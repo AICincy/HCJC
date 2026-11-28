@@ -1,19 +1,5 @@
 [
   {
-    "event": "booked",
-    "inmate_number": "2144957",
-    "name": "HENDERSON LORRAINE",
-    "timestamp_utc": "2026-09-10T18:26:52Z",
-    "note": "booked 9/10/26"
-  },
-  {
-    "event": "booked",
-    "inmate_number": "2494577",
-    "name": "WEAVER SAMUEL",
-    "timestamp_utc": "2026-09-10T18:26:52Z",
-    "note": "booked 9/10/26"
-  },
-  {
     "event": "updated",
     "inmate_number": "2485501",
     "name": "FREDERICK CHRISTIAN",
@@ -69998,5 +69984,19 @@
     "name": "WHITTEN BETHANY",
     "timestamp_utc": "2026-11-28T19:10:44Z",
     "note": ""
+  },
+  {
+    "event": "updated",
+    "inmate_number": "14465223",
+    "name": "BAILEY MILASHA",
+    "timestamp_utc": "2026-11-28T20:12:41Z",
+    "note": ""
+  },
+  {
+    "event": "released",
+    "inmate_number": "14611733",
+    "name": "CABA-DELACRUZ FRANCISCO",
+    "timestamp_utc": "2026-11-28T20:12:41Z",
+    "note": "no longer on HCSO public roster"
   }
 ]
