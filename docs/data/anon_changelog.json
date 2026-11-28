@@ -57445,39 +57445,15 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-21T22:11:26Z",
-    "inmate_number": "14149061",
-    "name": "RAMPERSAD NICHOLAS",
+    "date": "2026-11-21",
     "tier": "M2",
-    "category": "Obstructing official business",
-    "note": "booked 11/21/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-21T22:11:26Z",
-    "inmate_number": "14250094",
-    "name": "MILLS COURTNEY",
-    "tier": "M2",
-    "category": "Obstructing official business",
-    "note": "booked 11/21/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-21T22:11:26Z",
-    "inmate_number": "14577093",
-    "name": "NAPIER JACOB",
-    "tier": null,
-    "category": null,
-    "note": "booked 11/21/26"
+    "category": "Obstructing official business"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-21T22:11:26Z",
-    "inmate_number": "14688867",
-    "name": "RUFF MATTANIAH",
+    "date": "2026-11-21",
     "tier": "M1",
-    "category": "Driving without a valid license",
-    "note": ""
+    "category": "Driving without a valid license"
   },
   {
     "event": "updated",
@@ -66253,5 +66229,14 @@
     "tier": "M1",
     "category": "Assault",
     "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-11-28T22:43:40Z",
+    "inmate_number": "2006367",
+    "name": "WILLIAMSON DAVID",
+    "tier": "M1",
+    "category": "Cincinnati Municipal Code: general offenses",
+    "note": "booked 11/28/26"
   }
 ]
