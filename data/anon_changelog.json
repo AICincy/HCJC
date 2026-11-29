@@ -57793,48 +57793,21 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-22T21:12:28Z",
-    "inmate_number": "14097611",
-    "name": "JACKSON DOMMICKO",
-    "tier": "M2",
-    "category": "Obstructing official business",
-    "note": "booked 11/22/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-22T21:12:28Z",
-    "inmate_number": "14601411",
-    "name": "MOORE MICHAEL",
+    "date": "2026-11-22",
     "tier": "MM",
-    "category": "Bribery",
-    "note": "booked 11/22/26"
+    "category": "Bribery"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-22T21:12:28Z",
-    "inmate_number": "863306",
-    "name": "HILL DUANE",
+    "date": "2026-11-22",
     "tier": "M1",
-    "category": "Failure to comply with order or signal of police officer",
-    "note": ""
+    "category": "Failure to comply with order or signal of police officer"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-22T21:50:11Z",
-    "inmate_number": "14097611",
-    "name": "JACKSON DOMMICKO",
-    "tier": "M2",
-    "category": "Obstructing official business",
-    "note": ""
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-11-22T21:50:11Z",
-    "inmate_number": "14601411",
-    "name": "MOORE MICHAEL",
+    "date": "2026-11-22",
     "tier": "MM",
-    "category": "Bribery",
-    "note": ""
+    "category": "Bribery"
   },
   {
     "event": "updated",
@@ -66187,5 +66160,23 @@
     "tier": "M1",
     "category": "Receiving stolen property",
     "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-11-29T22:11:43Z",
+    "inmate_number": "1786219",
+    "name": "MCNEAR MARTEGOUS",
+    "tier": "M1",
+    "category": "Domestic violence",
+    "note": "booked 11/29/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-11-29T22:11:43Z",
+    "inmate_number": "2222755",
+    "name": "RILEY JERRY",
+    "tier": null,
+    "category": null,
+    "note": "booked (date not reported)"
   }
 ]
