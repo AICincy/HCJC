@@ -57810,40 +57810,16 @@
     "category": "Bribery"
   },
   {
-    "event": "updated",
-    "timestamp_utc": "2026-11-22T23:11:57Z",
-    "inmate_number": "14097611",
-    "name": "JACKSON DOMMICKO",
-    "tier": "M2",
-    "category": "Obstructing official business",
-    "note": ""
-  },
-  {
     "event": "booked",
-    "timestamp_utc": "2026-11-22T23:11:57Z",
-    "inmate_number": "14811432",
-    "name": "HARRISON-BYRD ASHTON",
-    "tier": "M2",
-    "category": "Obstructing official business",
-    "note": "booked 11/22/26"
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-11-22T23:11:57Z",
-    "inmate_number": "2448923",
-    "name": "DRUMMOND LESLIE",
-    "tier": "MM",
-    "category": "Open container of beer or intoxicating liquor in a vehicle",
-    "note": ""
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-22T23:11:57Z",
-    "inmate_number": "2549182",
-    "name": "STEGER SCOT",
+    "date": "2026-11-22",
     "tier": "M1",
-    "category": "Theft",
-    "note": "booked 11/22/26"
+    "category": "Theft"
+  },
+  {
+    "event": "booked",
+    "date": "2026-11-22",
+    "tier": "M1",
+    "category": "Receiving stolen property"
   },
   {
     "event": "booked",
@@ -66178,5 +66154,50 @@
     "tier": null,
     "category": null,
     "note": "booked (date not reported)"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-11-29T23:11:58Z",
+    "inmate_number": "14048961",
+    "name": "HARRIS TIMEYA",
+    "tier": "M2",
+    "category": "Resisting arrest",
+    "note": "booked 11/29/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-11-29T23:11:58Z",
+    "inmate_number": "1989679",
+    "name": "WALKER SHEFONTE",
+    "tier": "F2",
+    "category": "Felonious assault",
+    "note": "booked 11/29/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-11-29T23:11:58Z",
+    "inmate_number": "2222755",
+    "name": "RILEY JERRY",
+    "tier": "M1",
+    "category": "Violating protection order",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-11-29T23:11:58Z",
+    "inmate_number": "2327403",
+    "name": "BISHOP DION",
+    "tier": "M4",
+    "category": "Criminal trespass",
+    "note": "booked 11/29/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-11-29T23:11:58Z",
+    "inmate_number": "2504179",
+    "name": "COLE ZAKIUSS",
+    "tier": "F5",
+    "category": "Possession of drugs",
+    "note": "booked 11/29/26"
   }
 ]
