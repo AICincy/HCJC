@@ -57787,12 +57787,9 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-22T20:10:49Z",
-    "inmate_number": "863306",
-    "name": "HILL DUANE",
+    "date": "2026-11-22",
     "tier": "M1",
-    "category": "Failure to comply with order or signal of police officer",
-    "note": "booked 11/22/26"
+    "category": "Failure to comply with order or signal of police officer"
   },
   {
     "event": "booked",
@@ -66172,5 +66169,23 @@
     "tier": "M4",
     "category": "Criminal trespass",
     "note": "booked 11/29/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-11-29T20:12:32Z",
+    "inmate_number": "14720645",
+    "name": "LOPEZ LEVONTAE",
+    "tier": "M1",
+    "category": "Possessing criminal tools",
+    "note": "booked 11/29/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-11-29T20:12:32Z",
+    "inmate_number": "2148263",
+    "name": "CROSSTY DARIUS",
+    "tier": "M1",
+    "category": "Receiving stolen property",
+    "note": ""
   }
 ]
