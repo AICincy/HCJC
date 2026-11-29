@@ -1,12 +1,5 @@
 [
   {
-    "event": "booked",
-    "inmate_number": "14124472",
-    "name": "LEE DEANDRE",
-    "timestamp_utc": "2026-09-11T01:04:29Z",
-    "note": "booked 9/10/26"
-  },
-  {
     "event": "updated",
     "inmate_number": "14535272",
     "name": "GRAYSON BRIYONNA",
@@ -69998,5 +69991,12 @@
     "name": "MCFARLAND TRACY",
     "timestamp_utc": "2026-11-29T13:16:48Z",
     "note": ""
+  },
+  {
+    "event": "released",
+    "inmate_number": "14831326",
+    "name": "JAVMIRZAEV SHAVKAT",
+    "timestamp_utc": "2026-11-29T15:10:41Z",
+    "note": "no longer on HCSO public roster"
   }
 ]
