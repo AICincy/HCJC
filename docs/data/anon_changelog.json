@@ -58003,21 +58003,9 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-23T07:15:53Z",
-    "inmate_number": "14334892",
-    "name": "YISREAL ELIYAH",
+    "date": "2026-11-23",
     "tier": "M1",
-    "category": "Assault",
-    "note": "booked 11/23/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-23T08:13:34Z",
-    "inmate_number": "2818616",
-    "name": "GILLIAM DEVON",
-    "tier": "M1",
-    "category": "Driving under suspension",
-    "note": "booked 11/23/26"
+    "category": "Driving under suspension"
   },
   {
     "event": "booked",
@@ -66379,5 +66367,14 @@
     "tier": "M1",
     "category": "Operating a vehicle under the influence (OVI / DUI)",
     "note": "booked 11/30/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-11-30T08:14:18Z",
+    "inmate_number": "2569549",
+    "name": "BARBER MACCARA",
+    "tier": "M1",
+    "category": "Operating a vehicle under the influence (OVI / DUI)",
+    "note": ""
   }
 ]
