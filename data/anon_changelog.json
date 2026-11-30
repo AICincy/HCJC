@@ -57931,84 +57931,51 @@
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-23T03:10:42Z",
-    "inmate_number": "14797999",
-    "name": "HUNTER TONY",
+    "date": "2026-11-23",
     "tier": "M3",
-    "category": "Sexual imposition",
-    "note": ""
+    "category": "Sexual imposition"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-23T03:10:42Z",
-    "inmate_number": "1663237",
-    "name": "UNDERDOWN SOPHIE",
+    "date": "2026-11-23",
     "tier": "M1",
-    "category": "Aggravated menacing",
-    "note": "booked 11/22/26"
+    "category": "Aggravated menacing"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-23T04:10:15Z",
-    "inmate_number": "1663237",
-    "name": "UNDERDOWN SOPHIE",
+    "date": "2026-11-23",
     "tier": "M1",
-    "category": "Aggravated menacing",
-    "note": ""
+    "category": "Aggravated menacing"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-23T04:10:15Z",
-    "inmate_number": "387403",
-    "name": "PEREZ JOSE",
+    "date": "2026-11-23",
     "tier": "M1",
-    "category": "Driving under OVI suspension",
-    "note": "booked 11/22/26"
+    "category": "Driving under OVI suspension"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-23T04:10:15Z",
-    "inmate_number": "14660340",
-    "name": "BRADSHAW JIARELL",
+    "date": "2026-11-23",
     "tier": "F5",
-    "category": "Trafficking in drugs",
-    "note": "no longer on HCSO public roster"
+    "category": "Trafficking in drugs"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-23T04:10:15Z",
-    "inmate_number": "2374117",
-    "name": "DIZDARIC DAMIR",
+    "date": "2026-11-23",
     "tier": "M1",
-    "category": "Assault",
-    "note": "no longer on HCSO public roster"
+    "category": "Failure to comply with order or signal of police officer"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-23T04:10:15Z",
-    "inmate_number": "863306",
-    "name": "HILL DUANE",
+    "date": "2026-11-23",
     "tier": "M1",
-    "category": "Failure to comply with order or signal of police officer",
-    "note": "no longer on HCSO public roster"
+    "category": "Stopping after accident on public roads"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-23T04:10:15Z",
-    "inmate_number": "2218120",
-    "name": "MARTIN JEREMY",
+    "date": "2026-11-23",
     "tier": "M1",
-    "category": "Stopping after accident on public roads",
-    "note": "no longer on HCSO public roster"
-  },
-  {
-    "event": "released",
-    "timestamp_utc": "2026-11-23T04:10:15Z",
-    "inmate_number": "1449263",
-    "name": "SIZEMORE RALPH",
-    "tier": "M1",
-    "category": "Driving on a suspended/revoked license",
-    "note": "no longer on HCSO public roster"
+    "category": "Driving on a suspended/revoked license"
   },
   {
     "event": "booked",
@@ -66262,5 +66229,41 @@
     "tier": "MM",
     "category": "Sale and use of fireworks",
     "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-11-30T04:10:40Z",
+    "inmate_number": "14831063",
+    "name": "JONES PARRIN",
+    "tier": "M1",
+    "category": "Misuse of credit cards",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-11-30T04:10:40Z",
+    "inmate_number": "2155672",
+    "name": "HENDRIX JASON",
+    "tier": "M1",
+    "category": "Assault",
+    "note": "booked 11/29/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-11-30T04:10:40Z",
+    "inmate_number": "2330412",
+    "name": "PRATHER TANYIKA",
+    "tier": "MM",
+    "category": "Sale and use of fireworks",
+    "note": ""
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-11-30T04:10:40Z",
+    "inmate_number": "2148263",
+    "name": "CROSSTY DARIUS",
+    "tier": "M1",
+    "category": "Receiving stolen property",
+    "note": "no longer on HCSO public roster"
   }
 ]
