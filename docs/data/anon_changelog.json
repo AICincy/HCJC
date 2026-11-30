@@ -57979,30 +57979,21 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-23T05:09:46Z",
-    "inmate_number": "14255679",
-    "name": "TRIMM ANDRE",
+    "date": "2026-11-23",
     "tier": "M1",
-    "category": "Assault",
-    "note": "booked 11/22/26"
+    "category": "Assault"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-23T05:09:46Z",
-    "inmate_number": "2834204",
-    "name": "RILEY KIONTAYE",
+    "date": "2026-11-23",
     "tier": "F5",
-    "category": "Possession of drugs",
-    "note": "booked 11/22/26"
+    "category": "Possession of drugs"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-23T05:09:46Z",
-    "inmate_number": "14797999",
-    "name": "HUNTER TONY",
+    "date": "2026-11-23",
     "tier": "M3",
-    "category": "Sexual imposition",
-    "note": "no longer on HCSO public roster"
+    "category": "Sexual imposition"
   },
   {
     "event": "booked",
@@ -66264,6 +66255,69 @@
     "name": "CROSSTY DARIUS",
     "tier": "M1",
     "category": "Receiving stolen property",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-11-30T05:10:57Z",
+    "inmate_number": "14819981",
+    "name": "WILLIAMS STEVEN",
+    "tier": "M1",
+    "category": "Violating protection order",
+    "note": "booked (date not reported)"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-11-30T05:10:57Z",
+    "inmate_number": "2155672",
+    "name": "HENDRIX JASON",
+    "tier": "M1",
+    "category": "Assault",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-11-30T05:10:57Z",
+    "inmate_number": "2185656",
+    "name": "BROWN BRANDON",
+    "tier": "M4",
+    "category": "Cincinnati Municipal Code: animals",
+    "note": "booked 11/29/26"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-11-30T05:10:57Z",
+    "inmate_number": "2327403",
+    "name": "BISHOP DION",
+    "tier": "M4",
+    "category": "Criminal trespass",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-11-30T05:10:57Z",
+    "inmate_number": "14831327",
+    "name": "ROBINSON RONNIQUE",
+    "tier": "M1",
+    "category": "Assault",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-11-30T05:10:57Z",
+    "inmate_number": "14781421",
+    "name": "WILLBEY JESSICA",
+    "tier": "M2",
+    "category": "Obstructing official business",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-11-30T05:10:57Z",
+    "inmate_number": "14484126",
+    "name": "ZEIS JORDAN",
+    "tier": "MM",
+    "category": "Disorderly conduct",
     "note": "no longer on HCSO public roster"
   }
 ]
