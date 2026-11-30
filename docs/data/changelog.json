@@ -1,34 +1,6 @@
 [
   {
     "event": "booked",
-    "inmate_number": "14396535",
-    "name": "CORNETT ANDRE",
-    "timestamp_utc": "2026-09-11T10:41:05Z",
-    "note": "booked 9/11/26"
-  },
-  {
-    "event": "booked",
-    "inmate_number": "14502981",
-    "name": "WHITE ANTONIO",
-    "timestamp_utc": "2026-09-11T10:41:05Z",
-    "note": "booked 9/11/26"
-  },
-  {
-    "event": "booked",
-    "inmate_number": "14823299",
-    "name": "PEREZ-GONZALEZ ANGEL",
-    "timestamp_utc": "2026-09-11T10:41:05Z",
-    "note": "booked 9/11/26"
-  },
-  {
-    "event": "booked",
-    "inmate_number": "14823300",
-    "name": "CENTERS CASSANDRA",
-    "timestamp_utc": "2026-09-11T10:41:05Z",
-    "note": "booked 9/11/26"
-  },
-  {
-    "event": "booked",
     "inmate_number": "2227821",
     "name": "FLADUNG JUSTIN",
     "timestamp_utc": "2026-09-11T10:41:05Z",
@@ -69998,5 +69970,33 @@
     "name": "WALKER SHEFONTE",
     "timestamp_utc": "2026-11-30T01:18:30Z",
     "note": ""
+  },
+  {
+    "event": "updated",
+    "inmate_number": "14484126",
+    "name": "ZEIS JORDAN",
+    "timestamp_utc": "2026-11-30T02:12:49Z",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "inmate_number": "14831425",
+    "name": "WEST TEMAR",
+    "timestamp_utc": "2026-11-30T02:12:49Z",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "inmate_number": "2330412",
+    "name": "PRATHER TANYIKA",
+    "timestamp_utc": "2026-11-30T02:12:49Z",
+    "note": "booked (date not reported)"
+  },
+  {
+    "event": "released",
+    "inmate_number": "14149585",
+    "name": "SIMPSON AARON",
+    "timestamp_utc": "2026-11-30T02:12:49Z",
+    "note": "no longer on HCSO public roster"
   }
 ]
