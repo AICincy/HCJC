@@ -58009,93 +58009,39 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-23T09:11:16Z",
-    "inmate_number": "14237594",
-    "name": "HOLYBEE JEFFREY",
-    "tier": "M1",
-    "category": "Violating protection order",
-    "note": "booked 11/23/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-23T09:11:16Z",
-    "inmate_number": "14638888",
-    "name": "VAN DOREN RYAN",
+    "date": "2026-11-23",
     "tier": "MM",
-    "category": "Speed limits",
-    "note": "booked 11/23/26"
+    "category": "Speed limits"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-23T09:11:16Z",
-    "inmate_number": "14735973",
-    "name": "GARCIA-TOMAS EVELYN",
-    "tier": null,
-    "category": null,
-    "note": "booked 11/23/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-23T10:11:14Z",
-    "inmate_number": "14164699",
-    "name": "SAMUELS DAMETRIS",
+    "date": "2026-11-23",
     "tier": "M1",
-    "category": "Operating a motor vehicle without lawful registration",
-    "note": "booked 11/23/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-23T10:11:14Z",
-    "inmate_number": "14493561",
-    "name": "MENDEZ-NIZ JAIME",
-    "tier": "M1",
-    "category": "Assault",
-    "note": "booked 11/23/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-23T10:11:14Z",
-    "inmate_number": "14551974",
-    "name": "RELIFORD-HOWARD TAEAVIN",
-    "tier": null,
-    "category": null,
-    "note": "booked (date not reported)"
+    "category": "Operating a motor vehicle without lawful registration"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-23T11:12:43Z",
-    "inmate_number": "14164699",
-    "name": "SAMUELS DAMETRIS",
+    "date": "2026-11-23",
     "tier": "M1",
-    "category": "Operating a motor vehicle without lawful registration",
-    "note": ""
+    "category": "Operating a motor vehicle without lawful registration"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-23T11:12:43Z",
-    "inmate_number": "14493561",
-    "name": "MENDEZ-NIZ JAIME",
+    "date": "2026-11-23",
     "tier": "M1",
-    "category": "Assault",
-    "note": ""
+    "category": "Assault"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-23T11:12:43Z",
-    "inmate_number": "14551974",
-    "name": "RELIFORD-HOWARD TAEAVIN",
+    "date": "2026-11-23",
     "tier": "M1",
-    "category": "Failure to comply with order or signal of police officer",
-    "note": ""
+    "category": "Failure to comply with order or signal of police officer"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-23T11:12:43Z",
-    "inmate_number": "14638888",
-    "name": "VAN DOREN RYAN",
+    "date": "2026-11-23",
     "tier": "MM",
-    "category": "Speed limits",
-    "note": ""
+    "category": "Speed limits"
   },
   {
     "event": "updated",
@@ -66385,5 +66331,14 @@
     "tier": "M1",
     "category": "Aggravated menacing",
     "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-11-30T11:12:51Z",
+    "inmate_number": "14372356",
+    "name": "WASHINGTON TOINAJA",
+    "tier": "M1",
+    "category": "Failure to comply with order or signal of police officer",
+    "note": "booked (date not reported)"
   }
 ]
