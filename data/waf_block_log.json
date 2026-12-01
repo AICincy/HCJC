@@ -1143609,5 +1143609,56 @@
     "photo_field_path": "img[2]@src data:image/png;base64",
     "payload_length": 0,
     "prev_sha256": "72ae91eef2a920ddc3284099d54eb3607958f71046f5f0fb2ddbe2bf54083296"
+  },
+  {
+    "timestamp_utc": "2026-12-01T06:11:52Z",
+    "event": "detail_page_waf_block",
+    "inmate_id": "1859541",
+    "url": "/justice-center-services/inmate-search/inmate-detail/?id=1859541",
+    "http_status": 502,
+    "failure_mode": "http_5xx",
+    "response_signature": null,
+    "response_length": 0,
+    "prev_sha256": "2f4d51834dc028476f46ba8733aebeee47dacca19cd108a6260b293ef68bd90d"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-01T06:12:31Z",
+    "inmate_id": "2677808",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "15f2276d313a35e22fc8ea9817615ecbd5a0025329e60b6101ce8f5e1bfc0176"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-01T06:12:33Z",
+    "inmate_id": "2681882",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "2bdcfc8d333f60ec1a032b0681f36186b0c74cfdb92e0175abb2f58922061387"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-01T06:12:33Z",
+    "inmate_id": "2683700",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "42b0c92c6b958ccf3118b3be9191144e0e95e6f897e86538591fc850cb66d92d"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-01T06:12:34Z",
+    "inmate_id": "2760811",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "df69741e2d152a7d769eb17fbf6bfe70300e0dfcf68d9e7608ad5f974c3e9936"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-01T06:12:34Z",
+    "inmate_id": "2784901",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "e06750736c1d9512163e6e0183025aa6eb3a26faf9b7129b443a02ef3c7eeda1"
   }
 ]
