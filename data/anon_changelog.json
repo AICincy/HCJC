@@ -50641,6 +50641,18 @@
   },
   {
     "event": "booked",
+    "date": "2026-10-14",
+    "tier": "MM",
+    "category": "Illegal use or possession of drug paraphernalia"
+  },
+  {
+    "event": "updated",
+    "date": "2026-10-14",
+    "tier": "MM",
+    "category": "Illegal use or possession of drug paraphernalia"
+  },
+  {
+    "event": "booked",
     "date": "2026-10-15",
     "tier": "M4",
     "category": "Criminal trespass"
@@ -58687,66 +58699,39 @@
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-24T09:51:22Z",
-    "inmate_number": "14745638",
-    "name": "DOUGLAS DONALD",
+    "date": "2026-11-24",
     "tier": "M1",
-    "category": "Failure to comply with order or signal of police officer",
-    "note": ""
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-24T09:51:22Z",
-    "inmate_number": "14680073",
-    "name": "LINDSEY BRIAN",
-    "tier": "M1",
-    "category": "Driving under suspension",
-    "note": "booked 11/24/26"
+    "category": "Failure to comply with order or signal of police officer"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-24T09:51:22Z",
-    "inmate_number": "2447571",
-    "name": "SEARS JOSHUA",
+    "date": "2026-11-24",
     "tier": "M1",
-    "category": "Assault",
-    "note": ""
+    "category": "Assault"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-24T09:51:22Z",
-    "inmate_number": "2824810",
-    "name": "POGUE CASEY",
+    "date": "2026-11-24",
     "tier": "MM",
-    "category": "Speed limits",
-    "note": ""
+    "category": "Speed limits"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-24T09:51:22Z",
-    "inmate_number": "940340",
-    "name": "PETTWAY JAMES",
+    "date": "2026-11-24",
     "tier": "M2",
-    "category": "Resisting arrest",
-    "note": "booked 11/24/26"
+    "category": "Resisting arrest"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-24T09:51:22Z",
-    "inmate_number": "2247378",
-    "name": "HUGHES JOSEPH",
+    "date": "2026-11-24",
     "tier": "MM",
-    "category": "Booking hold (no ORC code on file)",
-    "note": "no longer on HCSO public roster"
+    "category": "Booking hold (no ORC code on file)"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-24T11:13:04Z",
-    "inmate_number": "14330297",
-    "name": "SLONE ERICA",
-    "tier": "M1",
-    "category": "Violating protection order",
-    "note": "booked 11/24/26"
+    "date": "2026-11-24",
+    "tier": "M2",
+    "category": "Criminal damaging"
   },
   {
     "event": "booked",
@@ -66567,6 +66552,60 @@
     "name": "WILKERSON WILLIAM",
     "tier": "M4",
     "category": "Criminal trespass",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-01T12:14:38Z",
+    "inmate_number": "14580112",
+    "name": "MCCLINTON JSEAN",
+    "tier": "M1",
+    "category": "Cincinnati Municipal Code: general offenses",
+    "note": "booked 12/1/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-01T12:14:38Z",
+    "inmate_number": "14807852",
+    "name": "EVANS DEANDRE",
+    "tier": "F4",
+    "category": "Arson",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-01T12:14:38Z",
+    "inmate_number": "1535499",
+    "name": "HARRIS ARTEZ",
+    "tier": "MM",
+    "category": "Illegal use or possession of drug paraphernalia",
+    "note": "booked 12/1/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-01T12:14:38Z",
+    "inmate_number": "1931113",
+    "name": "OCONNER JASON",
+    "tier": "M4",
+    "category": "Criminal trespass",
+    "note": "booked 12/1/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-01T12:14:38Z",
+    "inmate_number": "2663344",
+    "name": "CHEATHAM LOUIS",
+    "tier": "M1",
+    "category": "Driving on a suspended/revoked license",
+    "note": "booked 12/1/26"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-01T12:14:38Z",
+    "inmate_number": "14830798",
+    "name": "YISREAL LEYAH",
+    "tier": null,
+    "category": null,
     "note": "no longer on HCSO public roster"
   }
 ]
