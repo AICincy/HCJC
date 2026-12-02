@@ -44875,6 +44875,12 @@
   },
   {
     "event": "booked",
+    "date": "2026-09-29",
+    "tier": "F1",
+    "category": "Murder"
+  },
+  {
+    "event": "booked",
     "date": "2026-10-03",
     "tier": "F2",
     "category": "Burglary"
@@ -47038,6 +47044,12 @@
     "date": "2026-10-06",
     "tier": "MM",
     "category": "Discard litter-public place"
+  },
+  {
+    "event": "released",
+    "date": "2026-10-06",
+    "tier": "F1",
+    "category": "Murder"
   },
   {
     "event": "updated",
@@ -59635,48 +59647,15 @@
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-25T23:14:48Z",
-    "inmate_number": "14294490",
-    "name": "RAY SYMONE",
+    "date": "2026-11-25",
     "tier": "M1",
-    "category": "Assault",
-    "note": ""
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-11-25T23:14:48Z",
-    "inmate_number": "14627583",
-    "name": "CARTER TYSON",
-    "tier": "M1",
-    "category": "Cincinnati Municipal Code: general offenses",
-    "note": ""
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-11-25T23:14:48Z",
-    "inmate_number": "1486177",
-    "name": "RILEY MAUHRECE",
-    "tier": "F3",
-    "category": "Tampering with evidence",
-    "note": ""
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-11-25T23:14:48Z",
-    "inmate_number": "2759309",
-    "name": "COLEMAN DEVON",
-    "tier": "M1",
-    "category": "Domestic violence",
-    "note": ""
+    "category": "Cincinnati Municipal Code: general offenses"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-25T23:14:48Z",
-    "inmate_number": "14444242",
-    "name": "CORNELL TRAVIS",
+    "date": "2026-11-25",
     "tier": "F2",
-    "category": "Robbery",
-    "note": "no longer on HCSO public roster"
+    "category": "Robbery"
   },
   {
     "event": "updated",
@@ -67074,6 +67053,51 @@
     "name": "LATAPY KERRIE",
     "tier": "M1",
     "category": "Using weapons while intoxicated",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-02T23:15:22Z",
+    "inmate_number": "14552239",
+    "name": "BOLIN KENNETH",
+    "tier": "M1",
+    "category": "Cincinnati Municipal Code: general offenses",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-02T23:15:22Z",
+    "inmate_number": "14561969",
+    "name": "ERKINS TIMARION",
+    "tier": "F1",
+    "category": "Murder",
+    "note": "booked 12/2/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-02T23:15:22Z",
+    "inmate_number": "1568975",
+    "name": "DENSON DAVID",
+    "tier": "M1",
+    "category": "Theft",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-02T23:15:22Z",
+    "inmate_number": "2387262",
+    "name": "GLIER TIMOTHY",
+    "tier": "M1",
+    "category": "Operating a vehicle under the influence (OVI / DUI)",
+    "note": "booked 12/2/26"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-02T23:15:22Z",
+    "inmate_number": "2013702",
+    "name": "KNAB PATRICIA",
+    "tier": "M1",
+    "category": "Operating a vehicle under the influence (OVI / DUI)",
     "note": "no longer on HCSO public roster"
   }
 ]
