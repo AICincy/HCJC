@@ -55374,6 +55374,18 @@
     "category": "Violating protection order"
   },
   {
+    "event": "booked",
+    "date": "2026-11-17",
+    "tier": "F5",
+    "category": "Breaking and entering"
+  },
+  {
+    "event": "updated",
+    "date": "2026-11-17",
+    "tier": "F5",
+    "category": "Breaking and entering"
+  },
+  {
     "event": "updated",
     "date": "2026-11-18",
     "tier": "F5",
@@ -57534,6 +57546,12 @@
     "category": "Obstructing official business"
   },
   {
+    "event": "released",
+    "date": "2026-11-21",
+    "tier": "F5",
+    "category": "Breaking and entering"
+  },
+  {
     "event": "booked",
     "date": "2026-11-22",
     "tier": null,
@@ -59251,93 +59269,45 @@
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-25T07:14:15Z",
-    "inmate_number": "1431846",
-    "name": "COMBS RONALD",
+    "date": "2026-11-25",
     "tier": "MM",
-    "category": "Disorderly conduct",
-    "note": ""
+    "category": "Disorderly conduct"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-25T07:14:15Z",
-    "inmate_number": "14625182",
-    "name": "SIMPSON KENYON",
+    "date": "2026-11-25",
     "tier": "M1",
-    "category": "Assault",
-    "note": ""
+    "category": "Assault"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-25T07:14:15Z",
-    "inmate_number": "1901813",
-    "name": "HILL ANTHONY",
+    "date": "2026-11-25",
     "tier": "M4",
-    "category": "Criminal trespass",
-    "note": "booked 11/25/26"
+    "category": "Criminal trespass"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-25T07:14:15Z",
-    "inmate_number": "1912376",
-    "name": "BELL NICKOLAS",
+    "date": "2026-11-25",
     "tier": "MM",
-    "category": "Turn and stop signals",
-    "note": "booked 11/25/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-25T07:14:15Z",
-    "inmate_number": "2069343",
-    "name": "HALE JASON",
-    "tier": "MM",
-    "category": "Disorderly conduct",
-    "note": "booked (date not reported)"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-25T07:14:15Z",
-    "inmate_number": "2500505",
-    "name": "TAPPLAR KIMBERLY",
-    "tier": "M1",
-    "category": "Assault",
-    "note": "booked 11/25/26"
+    "category": "Turn and stop signals"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-25T08:12:01Z",
-    "inmate_number": "1912376",
-    "name": "BELL NICKOLAS",
+    "date": "2026-11-25",
     "tier": "MM",
-    "category": "Turn and stop signals",
-    "note": ""
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-11-25T08:12:01Z",
-    "inmate_number": "2069343",
-    "name": "HALE JASON",
-    "tier": "MM",
-    "category": "Disorderly conduct",
-    "note": ""
+    "category": "Turn and stop signals"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-25T08:12:01Z",
-    "inmate_number": "2312913",
-    "name": "POOLE TEARIES",
+    "date": "2026-11-25",
     "tier": "M2",
-    "category": "Resisting arrest",
-    "note": "booked 11/25/26"
+    "category": "Resisting arrest"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-25T08:12:01Z",
-    "inmate_number": "14500222",
-    "name": "ITSCHNER ANTHONY",
+    "date": "2026-11-25",
     "tier": "F3",
-    "category": "Complicity",
-    "note": "no longer on HCSO public roster"
+    "category": "Complicity"
   },
   {
     "event": "booked",
@@ -66843,6 +66813,51 @@
     "name": "FERGUSON MALCOLM",
     "tier": "M1",
     "category": "Driving without a valid license",
+    "note": "booked 12/2/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-02T08:14:29Z",
+    "inmate_number": "14827769",
+    "name": "HOLLEY JUSTIN",
+    "tier": "MM",
+    "category": "Disorderly conduct",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-02T08:14:29Z",
+    "inmate_number": "2141430",
+    "name": "BODLEY WILLIAM",
+    "tier": "F5",
+    "category": "Possession of drugs",
+    "note": "booked (date not reported)"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-02T08:14:29Z",
+    "inmate_number": "2562356",
+    "name": "BARNES STEPHON",
+    "tier": "F5",
+    "category": "Possession of drugs",
+    "note": "booked 12/2/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-02T08:14:29Z",
+    "inmate_number": "2614429",
+    "name": "FERGUSON MALCOLM",
+    "tier": "M1",
+    "category": "Driving without a valid license",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-02T08:14:29Z",
+    "inmate_number": "2834798",
+    "name": "BUNCH DANIEL",
+    "tier": "F5",
+    "category": "Breaking and entering",
     "note": "booked 12/2/26"
   }
 ]
