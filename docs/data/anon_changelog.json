@@ -59334,31 +59334,16 @@
     "category": "Operating a motor vehicle without reasonable control"
   },
   {
-    "event": "updated",
-    "timestamp_utc": "2026-11-25T11:11:36Z",
-    "inmate_number": "2336652",
-    "name": "ISHAM CHARISSE",
+    "event": "booked",
+    "date": "2026-11-25",
     "tier": "M1",
-    "category": "Domestic violence",
-    "note": ""
+    "category": "Violation of community control / probation"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-25T12:14:00Z",
-    "inmate_number": "14154745",
-    "name": "MURPHY TYLER",
-    "tier": "M1",
-    "category": "Violation of community control / probation",
-    "note": "booked 11/25/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-25T12:14:00Z",
-    "inmate_number": "14827063",
-    "name": "ABBA MOHAMED",
+    "date": "2026-11-25",
     "tier": "M2",
-    "category": "Obstructing official business",
-    "note": "booked 11/25/26"
+    "category": "Obstructing official business"
   },
   {
     "event": "released",
@@ -66937,5 +66922,41 @@
     "tier": "MM",
     "category": "Expired driver's license",
     "note": "booked 12/2/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-02T12:14:38Z",
+    "inmate_number": "14354371",
+    "name": "WOOTEN MARK",
+    "tier": "F5",
+    "category": "Vandalism",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-02T12:14:38Z",
+    "inmate_number": "14619748",
+    "name": "LINDSEY ANTWON",
+    "tier": "M1",
+    "category": "Violating protection order",
+    "note": "booked 12/2/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-02T12:14:38Z",
+    "inmate_number": "1838903",
+    "name": "HUFF SHERYL",
+    "tier": null,
+    "category": null,
+    "note": "booked (date not reported)"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-02T12:14:38Z",
+    "inmate_number": "2141430",
+    "name": "BODLEY WILLIAM",
+    "tier": "MM",
+    "category": "Expired driver's license",
+    "note": ""
   }
 ]
