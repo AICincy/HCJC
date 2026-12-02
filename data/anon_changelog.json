@@ -59503,66 +59503,39 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-25T20:12:47Z",
-    "inmate_number": "1234529",
-    "name": "SPENCER STEVEN",
+    "date": "2026-11-25",
     "tier": "M1",
-    "category": "Driving on a suspended/revoked license",
-    "note": "booked 11/25/26"
+    "category": "Driving on a suspended/revoked license"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-25T20:12:47Z",
-    "inmate_number": "14193110",
-    "name": "CARR RONDALL",
+    "date": "2026-11-25",
     "tier": "M3",
-    "category": "Soliciting",
-    "note": ""
+    "category": "Soliciting"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-25T20:12:47Z",
-    "inmate_number": "14706761",
-    "name": "LANG NISZAHA",
+    "date": "2026-11-25",
     "tier": "F4",
-    "category": "Attempt to commit an offense",
-    "note": ""
+    "category": "Attempt to commit an offense"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-25T20:12:47Z",
-    "inmate_number": "14827063",
-    "name": "ABBA MOHAMED",
-    "tier": "M2",
-    "category": "Obstructing official business",
-    "note": ""
+    "date": "2026-11-25",
+    "tier": "F2",
+    "category": "Felonious assault"
+  },
+  {
+    "event": "updated",
+    "date": "2026-11-25",
+    "tier": "F1",
+    "category": "Aggravated robbery"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-25T20:12:47Z",
-    "inmate_number": "1486177",
-    "name": "RILEY MAUHRECE",
-    "tier": null,
-    "category": null,
-    "note": "booked (date not reported)"
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-11-25T20:12:47Z",
-    "inmate_number": "1959030",
-    "name": "EVANS VENICA",
-    "tier": "F2",
-    "category": "Felonious assault",
-    "note": ""
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-11-25T20:12:47Z",
-    "inmate_number": "2304856",
-    "name": "TOMBS LARRY",
-    "tier": "F1",
-    "category": "Aggravated robbery",
-    "note": ""
+    "date": "2026-11-25",
+    "tier": "F3",
+    "category": "Tampering with evidence"
   },
   {
     "event": "booked",
@@ -67032,6 +67005,51 @@
     "name": "WILSON RODNEY",
     "tier": "M1",
     "category": "Domestic violence",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-02T20:19:07Z",
+    "inmate_number": "1478682",
+    "name": "NEWELL CHARLES",
+    "tier": null,
+    "category": null,
+    "note": "booked 12/2/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-02T20:19:07Z",
+    "inmate_number": "2083213",
+    "name": "EWING ERIC",
+    "tier": "M1",
+    "category": "Domestic violence",
+    "note": "booked 12/2/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-02T20:19:07Z",
+    "inmate_number": "2566220",
+    "name": "LEAR NIHIEM",
+    "tier": null,
+    "category": null,
+    "note": "booked 12/2/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-02T20:19:07Z",
+    "inmate_number": "2704466",
+    "name": "LACKEY KENDELL",
+    "tier": "MM",
+    "category": "Illegal use or possession of drug paraphernalia",
+    "note": "booked (date not reported)"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-02T20:19:07Z",
+    "inmate_number": "2519989",
+    "name": "BAILEY CHRISTOPHER",
+    "tier": "MM",
+    "category": "Illegal use or possession of drug paraphernalia",
     "note": "no longer on HCSO public roster"
   }
 ]
