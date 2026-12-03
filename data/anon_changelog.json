@@ -59851,21 +59851,9 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-26T10:11:02Z",
-    "inmate_number": "1150086",
-    "name": "COMER FRANKLIN",
+    "date": "2026-11-26",
     "tier": "M1",
-    "category": "Domestic violence",
-    "note": "booked 11/26/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-26T10:11:02Z",
-    "inmate_number": "14337498",
-    "name": "DOXIE SHANEZ",
-    "tier": null,
-    "category": null,
-    "note": "booked (date not reported)"
+    "category": "Operating a vehicle under the influence (OVI / DUI)"
   },
   {
     "event": "updated",
@@ -67246,5 +67234,23 @@
     "tier": null,
     "category": null,
     "note": "booked (date not reported)"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-03T10:13:58Z",
+    "inmate_number": "1582727",
+    "name": "BOLWARE KEVIN",
+    "tier": "M1",
+    "category": "Assault",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-03T10:13:58Z",
+    "inmate_number": "1684770",
+    "name": "BERNEY JEROME",
+    "tier": "M1",
+    "category": "Aggravated menacing",
+    "note": "booked 12/3/26"
   }
 ]
