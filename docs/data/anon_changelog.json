@@ -59659,75 +59659,63 @@
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-26T00:14:26Z",
-    "inmate_number": "14336885",
-    "name": "SNIDER CY",
+    "date": "2026-11-26",
     "tier": "M1",
-    "category": "Driving without a valid license",
-    "note": ""
+    "category": "Driving without a valid license"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-26T00:14:26Z",
-    "inmate_number": "1465713",
-    "name": "STRICKLAND REGINALD",
+    "date": "2026-11-26",
     "tier": "M1",
-    "category": "Theft",
-    "note": "booked 11/25/26"
+    "category": "Theft"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-26T00:14:26Z",
-    "inmate_number": "14627583",
-    "name": "CARTER TYSON",
+    "date": "2026-11-26",
     "tier": "M1",
-    "category": "Cincinnati Municipal Code: general offenses",
-    "note": ""
+    "category": "Cincinnati Municipal Code: general offenses"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-26T00:14:26Z",
-    "inmate_number": "14621487",
-    "name": "TURNER TIERE",
+    "date": "2026-11-26",
     "tier": "M1",
-    "category": "Domestic violence",
-    "note": "booked 11/25/26"
+    "category": "Domestic violence"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-26T00:14:26Z",
-    "inmate_number": "14831248",
-    "name": "HERNANDEZ JUAN",
+    "date": "2026-11-26",
     "tier": "M4",
-    "category": "Failure to disclose personal information",
-    "note": "booked 11/25/26"
+    "category": "Failure to disclose personal information"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-26T00:14:26Z",
-    "inmate_number": "1553706",
-    "name": "HUNSCHE BRIAN",
+    "date": "2026-11-26",
     "tier": "MM",
-    "category": "Illegal use or possession of drug paraphernalia",
-    "note": "booked 11/25/26"
+    "category": "Illegal use or possession of drug paraphernalia"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-26T00:14:26Z",
-    "inmate_number": "2064003",
-    "name": "THOMAS DEMARCO",
+    "date": "2026-11-26",
     "tier": null,
-    "category": null,
-    "note": "booked (date not reported)"
+    "category": null
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-26T00:14:26Z",
-    "inmate_number": "2740918",
-    "name": "HOCKER SADA",
+    "date": "2026-11-26",
     "tier": "M1",
-    "category": "Theft",
-    "note": "no longer on HCSO public roster"
+    "category": "Theft"
+  },
+  {
+    "event": "updated",
+    "date": "2026-11-26",
+    "tier": null,
+    "category": null
+  },
+  {
+    "event": "released",
+    "date": "2026-11-26",
+    "tier": null,
+    "category": null
   },
   {
     "event": "booked",
@@ -67099,5 +67087,68 @@
     "tier": "M1",
     "category": "Operating a vehicle under the influence (OVI / DUI)",
     "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-03T00:15:12Z",
+    "inmate_number": "1370319",
+    "name": "SMITH DOUGLAS",
+    "tier": "MM",
+    "category": "Illegal use or possession of drug paraphernalia",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-03T00:15:12Z",
+    "inmate_number": "14455969",
+    "name": "BARHAM RAYMON",
+    "tier": "M2",
+    "category": "Resisting arrest",
+    "note": "booked 12/2/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-03T00:15:12Z",
+    "inmate_number": "14582973",
+    "name": "JENKINS TANYEIA",
+    "tier": "F2",
+    "category": "Burglary",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-03T00:15:12Z",
+    "inmate_number": "14561969",
+    "name": "ERKINS TIMARION",
+    "tier": "F1",
+    "category": "Murder",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-03T00:15:12Z",
+    "inmate_number": "14617904",
+    "name": "NEBLETT SCOTT",
+    "tier": "M2",
+    "category": "Obstructing official business",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-03T00:15:12Z",
+    "inmate_number": "14826095",
+    "name": "CASSON ELEANOR",
+    "tier": "M1",
+    "category": "Cruelty to companion animals",
+    "note": "booked 12/2/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-03T00:15:12Z",
+    "inmate_number": "2186677",
+    "name": "MORTON BILLY",
+    "tier": "MM",
+    "category": "Illegal use or possession of drug paraphernalia",
+    "note": "booked 12/2/26"
   }
 ]
