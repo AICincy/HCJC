@@ -59892,49 +59892,22 @@
     "category": "Abduction"
   },
   {
-    "event": "updated",
-    "timestamp_utc": "2026-11-26T13:18:08Z",
-    "inmate_number": "14243333",
-    "name": "CEPHAS KEYONNA",
-    "tier": "M1",
-    "category": "Failure to comply with order or signal of police officer",
-    "note": ""
-  },
-  {
     "event": "released",
-    "timestamp_utc": "2026-11-26T13:18:08Z",
-    "inmate_number": "14805907",
-    "name": "BOHMS AVEN",
+    "date": "2026-11-26",
     "tier": "MM",
-    "category": "Disorderly conduct",
-    "note": "no longer on HCSO public roster"
+    "category": "Disorderly conduct"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-26T13:18:08Z",
-    "inmate_number": "2696489",
-    "name": "JONES-HARRISON JEMARRIEN",
-    "tier": null,
-    "category": null,
-    "note": "no longer on HCSO public roster"
-  },
-  {
-    "event": "released",
-    "timestamp_utc": "2026-11-26T13:18:08Z",
-    "inmate_number": "841022",
-    "name": "LYONS DAVID",
+    "date": "2026-11-26",
     "tier": "MM",
-    "category": "Juvenile hold (no ORC code on file)",
-    "note": "no longer on HCSO public roster"
+    "category": "Juvenile hold (no ORC code on file)"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-26T13:18:08Z",
-    "inmate_number": "14771084",
-    "name": "QUARLES CLYDE",
+    "date": "2026-11-26",
     "tier": "M2",
-    "category": "Resisting arrest",
-    "note": "no longer on HCSO public roster"
+    "category": "Resisting arrest"
   },
   {
     "event": "released",
@@ -67288,5 +67261,41 @@
     "tier": null,
     "category": null,
     "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-03T14:21:04Z",
+    "inmate_number": "14078581",
+    "name": "MORRIS JESSICA",
+    "tier": "F5",
+    "category": "Trafficking in drugs",
+    "note": "booked 12/3/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-03T14:21:04Z",
+    "inmate_number": "14781955",
+    "name": "MCKENZIE HEAVEN",
+    "tier": "M1",
+    "category": "Domestic violence",
+    "note": "booked 12/3/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-03T14:21:04Z",
+    "inmate_number": "1976554",
+    "name": "PIERCE SCOTT",
+    "tier": "M1",
+    "category": "Theft",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-03T14:21:04Z",
+    "inmate_number": "2363442",
+    "name": "EVANS GERALD",
+    "tier": "F5",
+    "category": "Trafficking in drugs",
+    "note": "booked 12/3/26"
   }
 ]
