@@ -59766,40 +59766,10 @@
     "category": "Theft"
   },
   {
-    "event": "booked",
-    "timestamp_utc": "2026-11-26T03:10:30Z",
-    "inmate_number": "14403341",
-    "name": "COVINGTON JOHNATHAN",
-    "tier": "M1",
-    "category": "Driving on a suspended/revoked license",
-    "note": "booked (date not reported)"
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-11-26T03:10:30Z",
-    "inmate_number": "2654780",
-    "name": "JUNGDAHL ERIC",
-    "tier": "M1",
-    "category": "Theft",
-    "note": ""
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-26T03:10:30Z",
-    "inmate_number": "2658524",
-    "name": "VANOVER NICHOLLE",
-    "tier": "M1",
-    "category": "Theft",
-    "note": "booked 11/25/26"
-  },
-  {
     "event": "released",
-    "timestamp_utc": "2026-11-26T03:10:30Z",
-    "inmate_number": "14627583",
-    "name": "CARTER TYSON",
+    "date": "2026-11-26",
     "tier": "M1",
-    "category": "Cincinnati Municipal Code: general offenses",
-    "note": "no longer on HCSO public roster"
+    "category": "Cincinnati Municipal Code: general offenses"
   },
   {
     "event": "booked",
@@ -67099,5 +67069,50 @@
     "tier": "F2",
     "category": "Felonious assault",
     "note": "booked 12/2/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-03T03:11:53Z",
+    "inmate_number": "14425807",
+    "name": "WALKER DESHAWN",
+    "tier": "M1",
+    "category": "Theft",
+    "note": "booked 12/2/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-03T03:11:53Z",
+    "inmate_number": "2273524",
+    "name": "MOORE TYHISHA",
+    "tier": "M1",
+    "category": "Theft",
+    "note": "booked 12/2/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-03T03:11:53Z",
+    "inmate_number": "464787",
+    "name": "ROLF ROBERT",
+    "tier": "MM",
+    "category": "Speed limits",
+    "note": "booked 12/2/26"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-03T03:11:53Z",
+    "inmate_number": "2303958",
+    "name": "LOWE ANTOINETTE",
+    "tier": "F2",
+    "category": "Felonious assault",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-03T03:11:53Z",
+    "inmate_number": "1589639",
+    "name": "SCOTT MARCUS",
+    "tier": "M1",
+    "category": "Driving on a suspended/revoked license",
+    "note": "no longer on HCSO public roster"
   }
 ]
