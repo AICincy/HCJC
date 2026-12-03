@@ -59773,57 +59773,33 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-26T04:10:20Z",
-    "inmate_number": "14831254",
-    "name": "CASSELL LUKE",
+    "date": "2026-11-26",
     "tier": "M1",
-    "category": "Unauthorized use of a vehicle",
-    "note": "booked 11/25/26"
+    "category": "Unauthorized use of a vehicle"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-26T04:10:20Z",
-    "inmate_number": "1496462",
-    "name": "MARTIN MICHAEL",
-    "tier": null,
-    "category": null,
-    "note": "booked (date not reported)"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-26T04:10:20Z",
-    "inmate_number": "2330719",
-    "name": "WILFONG SHYNA",
+    "date": "2026-11-26",
     "tier": "MM",
-    "category": "Disorderly conduct",
-    "note": "booked 11/25/26"
+    "category": "Disorderly conduct"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-26T04:10:20Z",
-    "inmate_number": "14190093",
-    "name": "BOYD TRAVIS",
+    "date": "2026-11-26",
     "tier": "F5",
-    "category": "Forgery",
-    "note": "no longer on HCSO public roster"
+    "category": "Forgery"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-26T04:10:20Z",
-    "inmate_number": "14154745",
-    "name": "MURPHY TYLER",
+    "date": "2026-11-26",
     "tier": "M1",
-    "category": "Violation of community control / probation",
-    "note": "no longer on HCSO public roster"
+    "category": "Violation of community control / probation"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-26T04:10:20Z",
-    "inmate_number": "1234529",
-    "name": "SPENCER STEVEN",
+    "date": "2026-11-26",
     "tier": "M1",
-    "category": "Driving on a suspended/revoked license",
-    "note": "no longer on HCSO public roster"
+    "category": "Driving on a suspended/revoked license"
   },
   {
     "event": "updated",
@@ -67113,6 +67089,42 @@
     "name": "SCOTT MARCUS",
     "tier": "M1",
     "category": "Driving on a suspended/revoked license",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-03T04:13:17Z",
+    "inmate_number": "14267567",
+    "name": "LOARA JORGE",
+    "tier": "M1",
+    "category": "Domestic violence",
+    "note": "booked 12/2/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-03T04:13:17Z",
+    "inmate_number": "14268875",
+    "name": "PERKINS TYLER",
+    "tier": "M4",
+    "category": "Criminal trespass",
+    "note": "booked 12/2/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-03T04:13:17Z",
+    "inmate_number": "2303958",
+    "name": "LOWE ANTOINETTE",
+    "tier": "F2",
+    "category": "Felonious assault",
+    "note": "booked 12/2/26"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-03T04:13:17Z",
+    "inmate_number": "2338521",
+    "name": "EVANS ALEX",
+    "tier": null,
+    "category": null,
     "note": "no longer on HCSO public roster"
   }
 ]
