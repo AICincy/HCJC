@@ -59922,49 +59922,16 @@
     "category": "Falsification"
   },
   {
-    "event": "updated",
-    "timestamp_utc": "2026-11-26T22:12:35Z",
-    "inmate_number": "14725476",
-    "name": "TOOMBS DEMETRIUS",
-    "tier": "M1",
-    "category": "Theft",
-    "note": ""
-  },
-  {
     "event": "booked",
-    "timestamp_utc": "2026-11-26T22:12:35Z",
-    "inmate_number": "14730319",
-    "name": "SULLIVAN KEVIN",
-    "tier": null,
-    "category": null,
-    "note": "booked (date not reported)"
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-11-26T23:14:14Z",
-    "inmate_number": "14730319",
-    "name": "SULLIVAN KEVIN",
-    "tier": "M2",
-    "category": "Obstructing official business",
-    "note": ""
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-26T23:14:14Z",
-    "inmate_number": "14831286",
-    "name": "SHELTON BRENT",
+    "date": "2026-11-26",
     "tier": "M1",
-    "category": "Receiving stolen property",
-    "note": "booked 11/26/26"
+    "category": "Receiving stolen property"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-26T23:14:14Z",
-    "inmate_number": "1630380",
-    "name": "HERDMAN CORY",
+    "date": "2026-11-26",
     "tier": "M4",
-    "category": "Criminal trespass",
-    "note": "no longer on HCSO public roster"
+    "category": "Criminal trespass"
   },
   {
     "event": "booked",
@@ -68272,5 +68239,59 @@
     "tier": "M1",
     "category": "Aggravated menacing",
     "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-03T23:14:36Z",
+    "inmate_number": "1253450",
+    "name": "MINCEY EVA",
+    "tier": "M4",
+    "category": "Criminal trespass",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-03T23:14:36Z",
+    "inmate_number": "14184204",
+    "name": "BLANKUMSEE KENNETH",
+    "tier": "MM",
+    "category": "Booking hold (no ORC code on file)",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-03T23:14:36Z",
+    "inmate_number": "1837436",
+    "name": "MOONEY WILLIAM",
+    "tier": "M4",
+    "category": "Criminal trespass",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-03T23:14:36Z",
+    "inmate_number": "2027341",
+    "name": "HELMERS ERIC",
+    "tier": null,
+    "category": null,
+    "note": "booked (date not reported)"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-03T23:14:36Z",
+    "inmate_number": "2303958",
+    "name": "LOWE ANTOINETTE",
+    "tier": "M2",
+    "category": "Resisting arrest",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-03T23:14:36Z",
+    "inmate_number": "2421376",
+    "name": "EICHELBRENNER JAMES",
+    "tier": "MM",
+    "category": "Open container of beer or intoxicating liquor in a vehicle",
+    "note": ""
   }
 ]
