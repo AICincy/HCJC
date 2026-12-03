@@ -59815,84 +59815,27 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-26T07:15:15Z",
-    "inmate_number": "14542425",
-    "name": "CEPHAS KEITH",
+    "date": "2026-11-26",
     "tier": "M2",
-    "category": "Obstructing official business",
-    "note": "booked 11/26/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-26T07:15:15Z",
-    "inmate_number": "1497742",
-    "name": "BATTLE RICARDO",
-    "tier": null,
-    "category": null,
-    "note": "booked (date not reported)"
+    "category": "Obstructing official business"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-26T07:15:15Z",
-    "inmate_number": "1921097",
-    "name": "JONES CLIFFORD",
-    "tier": "M1",
-    "category": "Domestic violence",
-    "note": ""
-  },
-  {
-    "event": "released",
-    "timestamp_utc": "2026-11-26T07:15:15Z",
-    "inmate_number": "14825840",
-    "name": "ROBINSON STEVEN",
-    "tier": null,
-    "category": null,
-    "note": "no longer on HCSO public roster"
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-11-26T08:17:29Z",
-    "inmate_number": "14542425",
-    "name": "CEPHAS KEITH",
+    "date": "2026-11-26",
     "tier": "M2",
-    "category": "Obstructing official business",
-    "note": ""
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-26T08:17:29Z",
-    "inmate_number": "14805907",
-    "name": "BOHMS AVEN",
-    "tier": "MM",
-    "category": "Disorderly conduct",
-    "note": "booked 11/26/26"
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-11-26T08:17:29Z",
-    "inmate_number": "1497742",
-    "name": "BATTLE RICARDO",
-    "tier": "MM",
-    "category": "Disorderly conduct",
-    "note": ""
+    "category": "Obstructing official business"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-26T08:17:29Z",
-    "inmate_number": "1553706",
-    "name": "HUNSCHE BRIAN",
+    "date": "2026-11-26",
     "tier": "MM",
-    "category": "Illegal use or possession of drug paraphernalia",
-    "note": "no longer on HCSO public roster"
+    "category": "Illegal use or possession of drug paraphernalia"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-26T08:17:29Z",
-    "inmate_number": "14619817",
-    "name": "ROBERTS LANDYN",
+    "date": "2026-11-26",
     "tier": "M1",
-    "category": "Aggravated menacing",
-    "note": "no longer on HCSO public roster"
+    "category": "Aggravated menacing"
   },
   {
     "event": "updated",
@@ -67281,6 +67224,42 @@
     "name": "RADEKE MICHAEL",
     "tier": "M1",
     "category": "Operating motor vehicle without valid license",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-03T08:19:19Z",
+    "inmate_number": "14831799",
+    "name": "BARKSDALE MIKALE",
+    "tier": "M1",
+    "category": "Domestic violence",
+    "note": "booked 12/3/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-03T08:19:19Z",
+    "inmate_number": "2436468",
+    "name": "MANZ DAVID",
+    "tier": "MM",
+    "category": "Illegal use or possession of drug paraphernalia",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-03T08:19:19Z",
+    "inmate_number": "2638987",
+    "name": "JENKINS MAURICE",
+    "tier": "MM",
+    "category": "Disorderly conduct",
+    "note": "booked 12/3/26"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-03T08:19:19Z",
+    "inmate_number": "2663344",
+    "name": "CHEATHAM LOUIS",
+    "tier": "M1",
+    "category": "Driving on a suspended/revoked license",
     "note": "no longer on HCSO public roster"
   }
 ]
