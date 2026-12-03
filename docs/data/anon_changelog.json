@@ -59838,40 +59838,16 @@
     "category": "Aggravated menacing"
   },
   {
-    "event": "updated",
-    "timestamp_utc": "2026-11-26T09:10:25Z",
-    "inmate_number": "14542425",
-    "name": "CEPHAS KEITH",
-    "tier": "M2",
-    "category": "Obstructing official business",
-    "note": ""
+    "event": "booked",
+    "date": "2026-11-26",
+    "tier": "M1",
+    "category": "Aggravated menacing"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-26T09:10:25Z",
-    "inmate_number": "14701453",
-    "name": "GOMEZ NICOLAS",
+    "date": "2026-11-26",
     "tier": "M1",
-    "category": "Aggravated menacing",
-    "note": "booked 11/26/26"
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-11-26T09:10:25Z",
-    "inmate_number": "14805907",
-    "name": "BOHMS AVEN",
-    "tier": "MM",
-    "category": "Disorderly conduct",
-    "note": ""
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-26T09:10:25Z",
-    "inmate_number": "2545429",
-    "name": "OWENS DEVON",
-    "tier": "M1",
-    "category": "Failure to comply with order or signal of police officer",
-    "note": "booked 11/26/26"
+    "category": "Failure to comply with order or signal of police officer"
   },
   {
     "event": "booked",
@@ -67261,5 +67237,14 @@
     "tier": "M1",
     "category": "Driving on a suspended/revoked license",
     "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-03T09:11:29Z",
+    "inmate_number": "1582727",
+    "name": "BOLWARE KEVIN",
+    "tier": null,
+    "category": null,
+    "note": "booked (date not reported)"
   }
 ]
