@@ -59947,48 +59947,45 @@
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-27T01:13:20Z",
-    "inmate_number": "1824192",
-    "name": "ASHURST JEANNINE",
+    "date": "2026-11-27",
     "tier": "MM",
-    "category": "Disorderly conduct",
-    "note": ""
+    "category": "Disorderly conduct"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-27T02:13:33Z",
-    "inmate_number": "14830624",
-    "name": "NEIN CHENG-YU",
+    "date": "2026-11-27",
     "tier": "F5",
-    "category": "Telecommunications fraud",
-    "note": "booked 11/26/26"
+    "category": "Telecommunications fraud"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-27T02:13:33Z",
-    "inmate_number": "2474408",
-    "name": "SHAW LANDON",
+    "date": "2026-11-27",
     "tier": "M1",
-    "category": "Domestic violence",
-    "note": "booked 11/26/26"
+    "category": "Domestic violence"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-27T02:13:33Z",
-    "inmate_number": "1824192",
-    "name": "ASHURST JEANNINE",
+    "date": "2026-11-27",
     "tier": "MM",
-    "category": "Disorderly conduct",
-    "note": "no longer on HCSO public roster"
+    "category": "Disorderly conduct"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-27T02:13:33Z",
-    "inmate_number": "2294286",
-    "name": "BUSH ANDRE",
+    "date": "2026-11-27",
     "tier": "MM",
-    "category": "Open container of beer or intoxicating liquor in a vehicle",
-    "note": "no longer on HCSO public roster"
+    "category": "Open container of beer or intoxicating liquor in a vehicle"
+  },
+  {
+    "event": "updated",
+    "date": "2026-11-27",
+    "tier": null,
+    "category": null
+  },
+  {
+    "event": "released",
+    "date": "2026-11-27",
+    "tier": null,
+    "category": null
   },
   {
     "event": "updated",
@@ -68422,5 +68419,68 @@
     "tier": "F5",
     "category": "Harassment with a bodily substance",
     "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-04T02:13:35Z",
+    "inmate_number": "14305718",
+    "name": "GRIFFIN VADALE",
+    "tier": null,
+    "category": null,
+    "note": "booked (date not reported)"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-04T02:13:35Z",
+    "inmate_number": "14577717",
+    "name": "GALLIHER DONZEL",
+    "tier": "MM",
+    "category": "Speed limits",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-04T02:13:35Z",
+    "inmate_number": "14338661",
+    "name": "ROBINSON RAYQUON",
+    "tier": "M1",
+    "category": "Violating protection order",
+    "note": "booked 12/3/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-04T02:13:35Z",
+    "inmate_number": "14475391",
+    "name": "HAZEL JAMES",
+    "tier": "M4",
+    "category": "Operation in willful or wanton disregard of safety",
+    "note": "booked 12/3/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-04T02:13:35Z",
+    "inmate_number": "14831860",
+    "name": "STEWART CHARLOTTE",
+    "tier": null,
+    "category": null,
+    "note": "booked 12/3/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-04T02:13:35Z",
+    "inmate_number": "2546528",
+    "name": "HOPKINS MELVIN",
+    "tier": "F5",
+    "category": "Harassment with a bodily substance",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-04T02:13:35Z",
+    "inmate_number": "2765515",
+    "name": "ROBINSON KEYSHAWN",
+    "tier": null,
+    "category": null,
+    "note": "booked (date not reported)"
   }
 ]

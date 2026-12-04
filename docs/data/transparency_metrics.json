@@ -1,5 +1,5 @@
 {
-  "status": "BLOCKED",
+  "status": "FRESH",
   "roster_denial_open": false,
   "total_block_events": 15,
   "first_block_utc": "2026-05-30T23:07:48Z",
@@ -10,14 +10,14 @@
   "days_since_last_block": 14,
   "freshness_hours": 0.0,
   "roster_age_hours": 0.0,
-  "last_healthy_sweep_utc": "2026-12-04T01:12:03Z",
-  "detail_status": "DEGRADED",
-  "detail_denial_open": true,
-  "detail_denial_since_utc": "2026-12-03T01:14:13Z",
+  "last_healthy_sweep_utc": "2026-12-04T02:13:35Z",
+  "detail_status": "HEALTHY",
+  "detail_denial_open": false,
+  "detail_denial_since_utc": null,
   "total_detail_block_events": 711,
   "total_detail_degraded_events": 9,
-  "last_detail_failure_utc": "2026-12-03T01:14:16Z",
+  "last_detail_failure_utc": null,
   "stale_alarm_hours": 6.0,
-  "roster_generated_utc": "2026-12-04T01:12:03Z",
-  "computed_utc": "2026-12-04T01:12:03Z"
+  "roster_generated_utc": "2026-12-04T02:13:35Z",
+  "computed_utc": "2026-12-04T02:13:35Z"
 }
