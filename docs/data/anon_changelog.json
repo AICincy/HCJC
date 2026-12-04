@@ -60211,48 +60211,15 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-27T22:10:55Z",
-    "inmate_number": "14078514",
-    "name": "OMALLEY STORMIE",
+    "date": "2026-11-27",
     "tier": "M1",
-    "category": "Theft",
-    "note": "booked 11/27/26"
+    "category": "Theft"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-27T22:10:55Z",
-    "inmate_number": "14611733",
-    "name": "CABA-DELACRUZ FRANCISCO",
+    "date": "2026-11-27",
     "tier": "M1",
-    "category": "Failure to comply with order or signal of police officer",
-    "note": "booked 11/27/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-27T22:10:55Z",
-    "inmate_number": "14746309",
-    "name": "SANDERS LAQUISHA",
-    "tier": null,
-    "category": null,
-    "note": "booked 11/27/26"
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-11-27T22:10:55Z",
-    "inmate_number": "14831324",
-    "name": "BOSTON CHANEL",
-    "tier": "M1",
-    "category": "Theft",
-    "note": ""
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-27T22:10:55Z",
-    "inmate_number": "14831326",
-    "name": "JAVMIRZAEV SHAVKAT",
-    "tier": "M1",
-    "category": "Theft",
-    "note": "booked 11/27/26"
+    "category": "Failure to comply with order or signal of police officer"
   },
   {
     "event": "booked",
@@ -69639,6 +69606,69 @@
     "name": "WILLIS ARTRELL",
     "tier": "M1",
     "category": "Theft",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-04T22:11:03Z",
+    "inmate_number": "14702029",
+    "name": "WILLIAMS CHARLES",
+    "tier": "M1",
+    "category": "Domestic violence",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-04T22:11:03Z",
+    "inmate_number": "14737682",
+    "name": "LONG WALKER",
+    "tier": null,
+    "category": null,
+    "note": "booked 12/4/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-04T22:11:03Z",
+    "inmate_number": "1523052",
+    "name": "DAILEY JABARI",
+    "tier": "F5",
+    "category": "Trafficking in drugs",
+    "note": "booked 12/4/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-04T22:11:03Z",
+    "inmate_number": "2000566",
+    "name": "HOLLEY MELISSA",
+    "tier": "M1",
+    "category": "Theft",
+    "note": "booked 12/4/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-04T22:11:03Z",
+    "inmate_number": "2277604",
+    "name": "TRUXTON RUSSELL",
+    "tier": null,
+    "category": null,
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-04T22:11:03Z",
+    "inmate_number": "2673676",
+    "name": "HARRIS JASON",
+    "tier": "M1",
+    "category": "Violating protection order",
+    "note": "booked 12/4/26"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-04T22:11:03Z",
+    "inmate_number": "2303958",
+    "name": "LOWE ANTOINETTE",
+    "tier": "M2",
+    "category": "Resisting arrest",
     "note": "no longer on HCSO public roster"
   }
 ]
