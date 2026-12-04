@@ -59935,12 +59935,15 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-27T00:12:47Z",
-    "inmate_number": "1824192",
-    "name": "ASHURST JEANNINE",
+    "date": "2026-11-27",
     "tier": "MM",
-    "category": "Disorderly conduct",
-    "note": "booked 11/26/26"
+    "category": "Disorderly conduct"
+  },
+  {
+    "event": "booked",
+    "date": "2026-11-27",
+    "tier": null,
+    "category": null
   },
   {
     "event": "updated",
@@ -68293,5 +68296,77 @@
     "tier": "MM",
     "category": "Open container of beer or intoxicating liquor in a vehicle",
     "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-04T00:13:23Z",
+    "inmate_number": "14184204",
+    "name": "BLANKUMSEE KENNETH",
+    "tier": "MM",
+    "category": "Marijuana control",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-04T00:13:23Z",
+    "inmate_number": "14693211",
+    "name": "GAINES DARYL",
+    "tier": "F5",
+    "category": "Possession of drugs",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-04T00:13:23Z",
+    "inmate_number": "14577717",
+    "name": "GALLIHER DONZEL",
+    "tier": null,
+    "category": null,
+    "note": "booked (date not reported)"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-04T00:13:23Z",
+    "inmate_number": "14775445",
+    "name": "MASON DAYYANA`",
+    "tier": "M1",
+    "category": "Theft",
+    "note": "booked 12/3/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-04T00:13:23Z",
+    "inmate_number": "1552650",
+    "name": "COLEMAN DORIAN",
+    "tier": "M2",
+    "category": "Criminal damaging",
+    "note": "booked 12/3/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-04T00:13:23Z",
+    "inmate_number": "1976813",
+    "name": "SULLIVAN CHARLES",
+    "tier": "M1",
+    "category": "Driving on a suspended/revoked license",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-04T00:13:23Z",
+    "inmate_number": "2027341",
+    "name": "HELMERS ERIC",
+    "tier": "M1",
+    "category": "Receiving stolen property",
+    "note": ""
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-04T00:13:23Z",
+    "inmate_number": "2477792",
+    "name": "GUNN ERIC",
+    "tier": "F5",
+    "category": "Trafficking in drugs",
+    "note": "no longer on HCSO public roster"
   }
 ]
