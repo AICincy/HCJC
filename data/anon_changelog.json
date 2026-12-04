@@ -60223,21 +60223,9 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-27T23:11:20Z",
-    "inmate_number": "14831327",
-    "name": "ROBINSON RONNIQUE",
-    "tier": null,
-    "category": null,
-    "note": "booked (date not reported)"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-27T23:11:20Z",
-    "inmate_number": "2235481",
-    "name": "ALEXANDER CORTEZ",
+    "date": "2026-11-27",
     "tier": "F5",
-    "category": "Possession of drugs",
-    "note": "booked 11/27/26"
+    "category": "Possession of drugs"
   },
   {
     "event": "updated",
@@ -69669,6 +69657,96 @@
     "name": "LOWE ANTOINETTE",
     "tier": "M2",
     "category": "Resisting arrest",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-04T23:12:18Z",
+    "inmate_number": "14619452",
+    "name": "WHEELER KATLYN",
+    "tier": "MM",
+    "category": "Illegal use or possession of drug paraphernalia",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-04T23:12:18Z",
+    "inmate_number": "2732869",
+    "name": "TAYLOR SHAMESHA",
+    "tier": "MM",
+    "category": "Illegal use or possession of drug paraphernalia",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-04T23:12:18Z",
+    "inmate_number": "2682417",
+    "name": "PRESTON ADAM",
+    "tier": "M1",
+    "category": "Domestic violence",
+    "note": "booked 12/4/26"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-04T23:12:18Z",
+    "inmate_number": "14829242",
+    "name": "BATTLE WILLIAM",
+    "tier": null,
+    "category": null,
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-04T23:12:18Z",
+    "inmate_number": "2724857",
+    "name": "FEAGIN TYRE",
+    "tier": "M1",
+    "category": "Domestic violence",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-04T23:12:18Z",
+    "inmate_number": "14330067",
+    "name": "FERGUSON DANA",
+    "tier": null,
+    "category": null,
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-04T23:12:18Z",
+    "inmate_number": "14580512",
+    "name": "HAMPTON CAYDON",
+    "tier": "MM",
+    "category": "Compelling prostitution",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-04T23:12:18Z",
+    "inmate_number": "14495684",
+    "name": "JOHNSON DIAMOND",
+    "tier": "F1",
+    "category": "Aggravated burglary",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-04T23:12:18Z",
+    "inmate_number": "2766758",
+    "name": "PFIERRMAN STELLA",
+    "tier": "MM",
+    "category": "Illegal use or possession of drug paraphernalia",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-04T23:12:18Z",
+    "inmate_number": "2765515",
+    "name": "ROBINSON KEYSHAWN",
+    "tier": "M1",
+    "category": "Failure to comply with order or signal of police officer",
     "note": "no longer on HCSO public roster"
   }
 ]
