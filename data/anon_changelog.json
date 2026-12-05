@@ -41304,6 +41304,12 @@
     "category": "Theft"
   },
   {
+    "event": "released",
+    "date": "2026-09-23",
+    "tier": "M1",
+    "category": "Domestic violence"
+  },
+  {
     "event": "booked",
     "date": "2026-09-24",
     "tier": "F5",
@@ -60528,33 +60534,6 @@
     "category": "Criminal damaging"
   },
   {
-    "event": "booked",
-    "timestamp_utc": "2026-11-28T19:10:44Z",
-    "inmate_number": "14465223",
-    "name": "BAILEY MILASHA",
-    "tier": "M2",
-    "category": "Criminal damaging",
-    "note": "booked 11/28/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-28T19:10:44Z",
-    "inmate_number": "14706232",
-    "name": "COLLINS JOHN",
-    "tier": "M1",
-    "category": "Theft",
-    "note": "booked 11/28/26"
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-11-28T19:10:44Z",
-    "inmate_number": "2588276",
-    "name": "WHITTEN BETHANY",
-    "tier": "M1",
-    "category": "Domestic violence",
-    "note": ""
-  },
-  {
     "event": "updated",
     "timestamp_utc": "2026-11-28T20:12:41Z",
     "inmate_number": "14465223",
@@ -70002,6 +69981,33 @@
     "name": "WHALEY ROBERT",
     "tier": "M1",
     "category": "Driving under suspension",
+    "note": "booked 12/5/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-05T20:12:02Z",
+    "inmate_number": "14217529",
+    "name": "GUERRANT DONALD",
+    "tier": "MM",
+    "category": "Obstructing justice",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-05T20:12:02Z",
+    "inmate_number": "14476314",
+    "name": "SANDERS DBENJAMIN",
+    "tier": "M1",
+    "category": "Domestic violence",
+    "note": "booked 12/5/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-05T20:12:02Z",
+    "inmate_number": "14821451",
+    "name": "BENSON DAVION",
+    "tier": null,
+    "category": null,
     "note": "booked 12/5/26"
   }
 ]
