@@ -59706,6 +59706,12 @@
     "category": "Robbery"
   },
   {
+    "event": "booked",
+    "date": "2026-11-25",
+    "tier": "M1",
+    "category": "Violating protection order"
+  },
+  {
     "event": "updated",
     "date": "2026-11-26",
     "tier": "M1",
@@ -70008,6 +70014,42 @@
     "name": "VALADEZ SAMUEL",
     "tier": "F4",
     "category": "Attempt to commit an offense",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-05T17:12:49Z",
+    "inmate_number": "14335948",
+    "name": "ANDERSON SIVAN",
+    "tier": "M1",
+    "category": "Violating protection order",
+    "note": "booked 12/5/26"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-05T17:12:49Z",
+    "inmate_number": "14176552",
+    "name": "BOOMERSHINE KYLE",
+    "tier": "M4",
+    "category": "Criminal trespass",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-05T17:12:49Z",
+    "inmate_number": "14596602",
+    "name": "THOMPKINS ZYAN",
+    "tier": "M4",
+    "category": "Criminal trespass",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-05T17:12:49Z",
+    "inmate_number": "14437384",
+    "name": "YISRAEL SHEMEYAH",
+    "tier": "M4",
+    "category": "Failure to disclose personal information",
     "note": "no longer on HCSO public roster"
   }
 ]
