@@ -1147782,5 +1147782,44 @@
     "roster_stale_hours": 0.5,
     "note": "HCSO list sweep returned a degraded roster; last-good data kept.",
     "prev_sha256": "3875c2c799484c627a709bcbe516c31c6eb5f15535067f2bddfe2ba27ff4df0f"
+  },
+  {
+    "timestamp_utc": "2026-12-05T11:15:37Z",
+    "event": "recovered",
+    "seen_count": 1109,
+    "note": "HCSO list sweep succeeded; automated access restored.",
+    "prev_sha256": "5a9260476ebbeade5b194a75cf5c3da7e5a93d89e41a0e2b4870f42cd0de251b"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-05T11:15:48Z",
+    "inmate_id": "14354371",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "f4b25ba47c385273cc391c7897dea4da33514966ca815b29a14f2c0a25a0fed1"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-05T11:15:48Z",
+    "inmate_id": "14371443",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "f765a1f512a87972dbe0a03fb1b79c3cc73302296bf9798f833331cee80df199"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-05T11:15:58Z",
+    "inmate_id": "1684770",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "e444ff3260b7f32c68ce1795e771e7860397cb4e12294bb3bebbc75274aaa4c8"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-05T11:16:00Z",
+    "inmate_id": "1829865",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "78d1f1825949f35fa74625e0194dc1a9433fae57e104afa02b08f4b2564a5055"
   }
 ]
