@@ -55422,6 +55422,24 @@
     "category": "Breaking and entering"
   },
   {
+    "event": "booked",
+    "date": "2026-11-17",
+    "tier": "M1",
+    "category": "Driving on a suspended/revoked license"
+  },
+  {
+    "event": "updated",
+    "date": "2026-11-17",
+    "tier": "M1",
+    "category": "Driving on a suspended/revoked license"
+  },
+  {
+    "event": "released",
+    "date": "2026-11-17",
+    "tier": "M1",
+    "category": "Driving on a suspended/revoked license"
+  },
+  {
     "event": "updated",
     "date": "2026-11-18",
     "tier": "F5",
@@ -60378,40 +60396,22 @@
     "category": "Strangulation"
   },
   {
-    "event": "booked",
-    "timestamp_utc": "2026-11-28T07:14:53Z",
-    "inmate_number": "2107549",
-    "name": "PATTON JOHNATHAN",
-    "tier": null,
-    "category": null,
-    "note": "booked (date not reported)"
-  },
-  {
     "event": "updated",
-    "timestamp_utc": "2026-11-28T07:14:53Z",
-    "inmate_number": "2588276",
-    "name": "WHITTEN BETHANY",
-    "tier": "M1",
-    "category": "Domestic violence",
-    "note": ""
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-11-28T07:43:38Z",
-    "inmate_number": "2107549",
-    "name": "PATTON JOHNATHAN",
+    "date": "2026-11-28",
     "tier": "F2",
-    "category": "Robbery",
-    "note": ""
+    "category": "Robbery"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-28T07:43:38Z",
-    "inmate_number": "2635096",
-    "name": "BLUM ZACHARY",
+    "date": "2026-11-28",
     "tier": "M1",
-    "category": "Driving on a suspended/revoked license",
-    "note": "booked 11/28/26"
+    "category": "Driving on a suspended/revoked license"
+  },
+  {
+    "event": "booked",
+    "date": "2026-11-28",
+    "tier": "M1",
+    "category": "Driving under suspension"
   },
   {
     "event": "booked",
@@ -69925,5 +69925,68 @@
     "tier": "M4",
     "category": "Criminal trespass",
     "note": "booked (date not reported)"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-05T08:13:39Z",
+    "inmate_number": "14535565",
+    "name": "THOMAS KHALEL",
+    "tier": "M1",
+    "category": "Receiving stolen property",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-05T08:13:39Z",
+    "inmate_number": "14419079",
+    "name": "SOW MOUSSA",
+    "tier": "M4",
+    "category": "Criminal trespass",
+    "note": "booked 12/5/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-05T08:13:39Z",
+    "inmate_number": "2138618",
+    "name": "SMITH DONALD",
+    "tier": "F3",
+    "category": "Having weapons while under disability",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-05T08:13:39Z",
+    "inmate_number": "14609201",
+    "name": "FREELAND JULIAN",
+    "tier": "M1",
+    "category": "Driving on a suspended/revoked license",
+    "note": "booked 12/5/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-05T08:13:39Z",
+    "inmate_number": "2623056",
+    "name": "HOLMES TROY",
+    "tier": "M1",
+    "category": "Using weapons while intoxicated",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-05T08:13:39Z",
+    "inmate_number": "2685510",
+    "name": "BRAUNSKILL TANYAH",
+    "tier": "M4",
+    "category": "Criminal trespass",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-05T08:13:39Z",
+    "inmate_number": "2327293",
+    "name": "OGLESBY ANDRE",
+    "tier": "M1",
+    "category": "Domestic violence",
+    "note": "booked 12/5/26"
   }
 ]
