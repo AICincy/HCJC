@@ -60445,39 +60445,21 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-28T12:12:54Z",
-    "inmate_number": "14831360",
-    "name": "GONZALEZ-PEREZ DILMAR",
+    "date": "2026-11-28",
     "tier": "M1",
-    "category": "Driving without a valid license",
-    "note": "booked 11/28/26"
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-11-28T12:12:54Z",
-    "inmate_number": "2623948",
-    "name": "ROBLES ALEXIS",
-    "tier": "MM",
-    "category": "Disorderly conduct",
-    "note": ""
+    "category": "Driving without a valid license"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-28T13:14:00Z",
-    "inmate_number": "2447377",
-    "name": "FLEMING ARIUS",
+    "date": "2026-11-28",
     "tier": "M1",
-    "category": "Cincinnati Municipal Code: general offenses",
-    "note": "no longer on HCSO public roster"
+    "category": "Cincinnati Municipal Code: general offenses"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-28T13:14:00Z",
-    "inmate_number": "14831248",
-    "name": "HERNANDEZ JUAN",
+    "date": "2026-11-28",
     "tier": "M4",
-    "category": "Failure to disclose personal information",
-    "note": "no longer on HCSO public roster"
+    "category": "Failure to disclose personal information"
   },
   {
     "event": "booked",
@@ -69973,5 +69955,23 @@
     "tier": "M1",
     "category": "Driving under suspension",
     "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-05T13:22:58Z",
+    "inmate_number": "2327293",
+    "name": "OGLESBY ANDRE",
+    "tier": "M1",
+    "category": "Domestic violence",
+    "note": "booked 12/5/26"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-05T13:22:58Z",
+    "inmate_number": "2245825",
+    "name": "TAYLOR JAMEL",
+    "tier": null,
+    "category": null,
+    "note": "no longer on HCSO public roster"
   }
 ]

@@ -1,20 +1,6 @@
 [
   {
     "event": "updated",
-    "inmate_number": "14502724",
-    "name": "WILSON JOEL",
-    "timestamp_utc": "2026-09-17T18:26:13Z",
-    "note": ""
-  },
-  {
-    "event": "updated",
-    "inmate_number": "1455495",
-    "name": "SMITH RASHAWN",
-    "timestamp_utc": "2026-09-17T18:26:13Z",
-    "note": ""
-  },
-  {
-    "event": "updated",
     "inmate_number": "14656662",
     "name": "DIA OMAR",
     "timestamp_utc": "2026-09-17T18:26:13Z",
@@ -69998,5 +69984,19 @@
     "name": "DAVIS ASHLEY",
     "timestamp_utc": "2026-12-05T12:11:29Z",
     "note": ""
+  },
+  {
+    "event": "booked",
+    "inmate_number": "2327293",
+    "name": "OGLESBY ANDRE",
+    "timestamp_utc": "2026-12-05T13:22:58Z",
+    "note": "booked 12/5/26"
+  },
+  {
+    "event": "released",
+    "inmate_number": "2245825",
+    "name": "TAYLOR JAMEL",
+    "timestamp_utc": "2026-12-05T13:22:58Z",
+    "note": "no longer on HCSO public roster"
   }
 ]
