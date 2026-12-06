@@ -60792,24 +60792,6 @@
     "category": "Theft"
   },
   {
-    "event": "booked",
-    "timestamp_utc": "2026-11-29T18:12:06Z",
-    "inmate_number": "14371238",
-    "name": "ROBERTSON EVAN",
-    "tier": "M1",
-    "category": "Domestic violence",
-    "note": "booked 11/29/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-29T18:12:06Z",
-    "inmate_number": "14831407",
-    "name": "RICHARDSON JAMES",
-    "tier": null,
-    "category": null,
-    "note": "booked 11/29/26"
-  },
-  {
     "event": "updated",
     "timestamp_utc": "2026-11-29T19:12:29Z",
     "inmate_number": "14371238",
@@ -70474,5 +70456,23 @@
     "tier": "MM",
     "category": "Speed limits",
     "note": "booked 12/6/26"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-06T19:10:15Z",
+    "inmate_number": "14475072",
+    "name": "HILLE SHEYENNE",
+    "tier": "M2",
+    "category": "Criminal damaging",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-06T19:10:15Z",
+    "inmate_number": "14145259",
+    "name": "SEIFERT ANTHONY",
+    "tier": "M2",
+    "category": "Obstructing official business",
+    "note": "no longer on HCSO public roster"
   }
 ]
