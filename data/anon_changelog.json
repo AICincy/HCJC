@@ -60607,66 +60607,45 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-29T02:12:08Z",
-    "inmate_number": "14781421",
-    "name": "WILLBEY JESSICA",
-    "tier": "M2",
-    "category": "Obstructing official business",
-    "note": "booked 11/28/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-29T02:12:08Z",
-    "inmate_number": "1742213",
-    "name": "THOMPSON ANGELO",
+    "date": "2026-11-29",
     "tier": "M4",
-    "category": "Criminal trespass",
-    "note": "booked 11/28/26"
+    "category": "Criminal trespass"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-29T02:12:08Z",
-    "inmate_number": "2586595",
-    "name": "COLVIN MARKEITH",
+    "date": "2026-11-29",
     "tier": "M2",
-    "category": "Obstructing official business",
-    "note": ""
+    "category": "Obstructing official business"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-29T03:10:12Z",
-    "inmate_number": "14781421",
-    "name": "WILLBEY JESSICA",
-    "tier": "M2",
-    "category": "Obstructing official business",
-    "note": ""
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-11-29T03:10:12Z",
-    "inmate_number": "1742213",
-    "name": "THOMPSON ANGELO",
+    "date": "2026-11-29",
     "tier": "M4",
-    "category": "Criminal trespass",
-    "note": ""
+    "category": "Criminal trespass"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-29T03:10:12Z",
-    "inmate_number": "14335948",
-    "name": "ANDERSON SIVAN",
+    "date": "2026-11-29",
     "tier": "M1",
-    "category": "Domestic violence",
-    "note": "no longer on HCSO public roster"
+    "category": "Domestic violence"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-29T03:10:12Z",
-    "inmate_number": "14411758",
-    "name": "CAMMON DONTE",
+    "date": "2026-11-29",
     "tier": "M4",
-    "category": "Cincinnati Municipal Code: dangerous weapons and fireworks (discharging firearms)",
-    "note": "no longer on HCSO public roster"
+    "category": "Cincinnati Municipal Code: dangerous weapons and fireworks (discharging firearms)"
+  },
+  {
+    "event": "released",
+    "date": "2026-11-29",
+    "tier": "M1",
+    "category": "Violating protection order"
+  },
+  {
+    "event": "released",
+    "date": "2026-11-29",
+    "tier": null,
+    "category": null
   },
   {
     "event": "booked",
@@ -70126,5 +70105,50 @@
     "tier": "MM",
     "category": "Child restraint / safety seat",
     "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-06T03:13:30Z",
+    "inmate_number": "14320787",
+    "name": "JACOBY BRADY",
+    "tier": "M4",
+    "category": "Operation in willful or wanton disregard of safety",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-06T03:13:30Z",
+    "inmate_number": "14310703",
+    "name": "PALMER ANNA",
+    "tier": null,
+    "category": null,
+    "note": "booked 12/5/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-06T03:13:30Z",
+    "inmate_number": "2148263",
+    "name": "CROSSTY DARIUS",
+    "tier": null,
+    "category": null,
+    "note": "booked (date not reported)"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-06T03:13:30Z",
+    "inmate_number": "2548928",
+    "name": "KELSOR GREGORY",
+    "tier": "MM",
+    "category": "Disorderly conduct",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-06T03:13:30Z",
+    "inmate_number": "2545465",
+    "name": "HALL DEMETRIS",
+    "tier": "F2",
+    "category": "Felonious assault",
+    "note": "booked 12/5/26"
   }
 ]
