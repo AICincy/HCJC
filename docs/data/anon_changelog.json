@@ -60649,57 +60649,33 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-29T05:11:54Z",
-    "inmate_number": "14128671",
-    "name": "JOHNSON FREDRICK",
+    "date": "2026-11-29",
     "tier": "M1",
-    "category": "Violating protection order",
-    "note": "booked 11/28/26"
+    "category": "Violating protection order"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-29T05:11:54Z",
-    "inmate_number": "14253927",
-    "name": "FRIERSO SHAWNIECE",
+    "date": "2026-11-29",
     "tier": "F2",
-    "category": "Strangulation",
-    "note": "booked 11/28/26"
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-11-29T05:11:54Z",
-    "inmate_number": "14710671",
-    "name": "THOMAS TRINITY",
-    "tier": "M4",
-    "category": "Criminal trespass",
-    "note": ""
+    "category": "Strangulation"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-29T05:11:54Z",
-    "inmate_number": "14831392",
-    "name": "MUNRO NICHOLAS",
+    "date": "2026-11-29",
     "tier": "MM",
-    "category": "Disorderly conduct",
-    "note": "booked 11/28/26"
+    "category": "Disorderly conduct"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-29T05:11:54Z",
-    "inmate_number": "1584126",
-    "name": "RADEKE MICHAEL",
+    "date": "2026-11-29",
     "tier": "M1",
-    "category": "Operating motor vehicle without valid license",
-    "note": "booked 11/28/26"
+    "category": "Operating motor vehicle without valid license"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-29T05:11:54Z",
-    "inmate_number": "2027341",
-    "name": "HELMERS ERIC",
+    "date": "2026-11-29",
     "tier": "MM",
-    "category": "Illegal use or possession of drug paraphernalia",
-    "note": "no longer on HCSO public roster"
+    "category": "Illegal use or possession of drug paraphernalia"
   },
   {
     "event": "updated",
@@ -70213,5 +70189,68 @@
     "tier": "F5",
     "category": "Possession of drugs",
     "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-06T06:10:35Z",
+    "inmate_number": "14673419",
+    "name": "COTTON-UPSHAW IVERY",
+    "tier": "M1",
+    "category": "Cincinnati Municipal Code: general offenses",
+    "note": "booked 12/6/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-06T06:10:35Z",
+    "inmate_number": "14745221",
+    "name": "COMPRESS WILTON",
+    "tier": "M1",
+    "category": "Cincinnati Municipal Code: general offenses",
+    "note": "booked 12/6/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-06T06:10:35Z",
+    "inmate_number": "1593075",
+    "name": "GLARDON CHRISTOPHER",
+    "tier": "F5",
+    "category": "Possession of firearm in liquor permit premises",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-06T06:10:35Z",
+    "inmate_number": "2486351",
+    "name": "BARNETT ROBERT",
+    "tier": "M2",
+    "category": "Criminal damaging",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-06T06:10:35Z",
+    "inmate_number": "2548928",
+    "name": "KELSOR GREGORY",
+    "tier": "MM",
+    "category": "Disorderly conduct",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-06T06:10:35Z",
+    "inmate_number": "2694848",
+    "name": "KINCAID JASMINE",
+    "tier": "M1",
+    "category": "Driving under suspension or cancellation",
+    "note": ""
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-06T06:10:35Z",
+    "inmate_number": "1223148",
+    "name": "SCOTT JOHNNY",
+    "tier": "MM",
+    "category": "Speed limits",
+    "note": "no longer on HCSO public roster"
   }
 ]
