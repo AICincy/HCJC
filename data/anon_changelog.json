@@ -60792,31 +60792,16 @@
     "category": "Theft"
   },
   {
-    "event": "updated",
-    "timestamp_utc": "2026-11-29T19:12:29Z",
-    "inmate_number": "14371238",
-    "name": "ROBERTSON EVAN",
+    "event": "booked",
+    "date": "2026-11-29",
     "tier": "M1",
-    "category": "Domestic violence",
-    "note": ""
+    "category": "Receiving stolen property"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-29T19:12:29Z",
-    "inmate_number": "2148263",
-    "name": "CROSSTY DARIUS",
-    "tier": "M1",
-    "category": "Receiving stolen property",
-    "note": "booked (date not reported)"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-29T19:12:29Z",
-    "inmate_number": "2469925",
-    "name": "WILKERSON WILLIAM",
-    "tier": "M4",
-    "category": "Criminal trespass",
-    "note": "booked 11/29/26"
+    "date": "2026-11-29",
+    "tier": "F3",
+    "category": "Having weapons while under disability"
   },
   {
     "event": "booked",
@@ -70474,5 +70459,23 @@
     "tier": "M2",
     "category": "Obstructing official business",
     "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-06T20:11:19Z",
+    "inmate_number": "14711204",
+    "name": "WILLIAMS NICKOLAS",
+    "tier": "M2",
+    "category": "Obstructing official business",
+    "note": "booked 12/6/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-06T20:11:19Z",
+    "inmate_number": "2800458",
+    "name": "SMITH LESHAWN",
+    "tier": "F2",
+    "category": "Robbery",
+    "note": "booked (date not reported)"
   }
 ]
