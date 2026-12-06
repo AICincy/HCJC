@@ -60649,15 +60649,6 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-29T04:14:31Z",
-    "inmate_number": "14710671",
-    "name": "THOMAS TRINITY",
-    "tier": "M4",
-    "category": "Criminal trespass",
-    "note": "booked (date not reported)"
-  },
-  {
-    "event": "booked",
     "timestamp_utc": "2026-11-29T05:11:54Z",
     "inmate_number": "14128671",
     "name": "JOHNSON FREDRICK",
@@ -70177,5 +70168,50 @@
     "tier": "F5",
     "category": "Possession of drugs",
     "note": "booked 12/5/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-06T05:11:10Z",
+    "inmate_number": "1254115",
+    "name": "HUGHES ERIC",
+    "tier": "M1",
+    "category": "Receiving stolen property",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-06T05:11:10Z",
+    "inmate_number": "1593075",
+    "name": "GLARDON CHRISTOPHER",
+    "tier": "F5",
+    "category": "Possession of firearm in liquor permit premises",
+    "note": "booked 12/5/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-06T05:11:10Z",
+    "inmate_number": "2148263",
+    "name": "CROSSTY DARIUS",
+    "tier": "F3",
+    "category": "Having weapons while under disability",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-06T05:11:10Z",
+    "inmate_number": "2545465",
+    "name": "HALL DEMETRIS",
+    "tier": "F2",
+    "category": "Felonious assault",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-06T05:11:10Z",
+    "inmate_number": "2558271",
+    "name": "CROOKS JESSICA",
+    "tier": "F5",
+    "category": "Possession of drugs",
+    "note": ""
   }
 ]
