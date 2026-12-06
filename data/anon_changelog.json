@@ -60577,66 +60577,33 @@
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-29T01:12:54Z",
-    "inmate_number": "14149585",
-    "name": "SIMPSON AARON",
+    "date": "2026-11-29",
     "tier": "F5",
-    "category": "Possession of drugs",
-    "note": ""
+    "category": "Possession of drugs"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-29T01:12:54Z",
-    "inmate_number": "14358744",
-    "name": "BINFORD ERVIN",
+    "date": "2026-11-29",
     "tier": "M1",
-    "category": "Violation of community control / probation",
-    "note": "booked 11/28/26"
+    "category": "Violation of community control / probation"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-29T01:12:54Z",
-    "inmate_number": "14831378",
-    "name": "COBURN CHAD",
-    "tier": "F5",
-    "category": "Possession of drugs",
-    "note": ""
+    "date": "2026-11-29",
+    "tier": "M1",
+    "category": "Assault"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-29T01:12:54Z",
-    "inmate_number": "14831380",
-    "name": "SANDERS MARTIN",
+    "date": "2026-11-29",
     "tier": "M1",
-    "category": "Assault",
-    "note": ""
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-11-29T01:12:54Z",
-    "inmate_number": "1821390",
-    "name": "LEAVER TRAVIS",
-    "tier": "M1",
-    "category": "Driving without a valid license",
-    "note": ""
+    "category": "Driving without a valid license"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-29T01:12:54Z",
-    "inmate_number": "2586595",
-    "name": "COLVIN MARKEITH",
+    "date": "2026-11-29",
     "tier": "M2",
-    "category": "Obstructing official business",
-    "note": "booked 11/28/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-29T01:12:54Z",
-    "inmate_number": "2719025",
-    "name": "ORR MARON",
-    "tier": "M2",
-    "category": "Obstructing official business",
-    "note": "booked 11/28/26"
+    "category": "Obstructing official business"
   },
   {
     "event": "booked",
@@ -70096,5 +70063,68 @@
     "tier": null,
     "category": null,
     "note": "booked (date not reported)"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-06T02:11:12Z",
+    "inmate_number": "1254115",
+    "name": "HUGHES ERIC",
+    "tier": "M1",
+    "category": "Receiving stolen property",
+    "note": "booked (date not reported)"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-06T02:11:12Z",
+    "inmate_number": "14320787",
+    "name": "JACOBY BRADY",
+    "tier": "M4",
+    "category": "Operation in willful or wanton disregard of safety",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-06T02:11:12Z",
+    "inmate_number": "14378441",
+    "name": "DAVIS CHARLES",
+    "tier": "M1",
+    "category": "Assault",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-06T02:11:12Z",
+    "inmate_number": "14832094",
+    "name": "FORD ISAIAH",
+    "tier": "M1",
+    "category": "Aggravated menacing",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-06T02:11:12Z",
+    "inmate_number": "2574973",
+    "name": "JOHNSON BILLY",
+    "tier": "MM",
+    "category": "Hitchhiking - soliciting employment, business, or contributions from occupant of vehicle",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-06T02:11:12Z",
+    "inmate_number": "2694848",
+    "name": "KINCAID JASMINE",
+    "tier": "M1",
+    "category": "Driving under suspension or cancellation",
+    "note": "booked 12/5/26"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-06T02:11:12Z",
+    "inmate_number": "14254248",
+    "name": "JACKSON REGINALD",
+    "tier": "MM",
+    "category": "Child restraint / safety seat",
+    "note": "no longer on HCSO public roster"
   }
 ]
