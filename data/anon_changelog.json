@@ -60727,12 +60727,9 @@
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-29T08:13:31Z",
-    "inmate_number": "2557118",
-    "name": "VORIS CHRISTINA",
+    "date": "2026-11-29",
     "tier": "M1",
-    "category": "Domestic violence",
-    "note": ""
+    "category": "Domestic violence"
   },
   {
     "event": "booked",
@@ -70318,5 +70315,41 @@
     "tier": "MM",
     "category": "Disorderly conduct",
     "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-06T08:53:19Z",
+    "inmate_number": "14145259",
+    "name": "SEIFERT ANTHONY",
+    "tier": null,
+    "category": null,
+    "note": "booked (date not reported)"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-06T08:53:19Z",
+    "inmate_number": "14807649",
+    "name": "PRICE MARCUS",
+    "tier": null,
+    "category": null,
+    "note": "booked 12/6/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-06T08:53:19Z",
+    "inmate_number": "2311681",
+    "name": "RAILEY JAHMEL",
+    "tier": "F5",
+    "category": "Possession of drugs",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-06T08:53:19Z",
+    "inmate_number": "2041139",
+    "name": "RACE GREGORY",
+    "tier": "M1",
+    "category": "Assault",
+    "note": "booked 12/6/26"
   }
 ]
