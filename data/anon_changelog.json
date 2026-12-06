@@ -60547,39 +60547,33 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-29T00:17:00Z",
-    "inmate_number": "14149585",
-    "name": "SIMPSON AARON",
+    "date": "2026-11-29",
     "tier": "F5",
-    "category": "Possession of drugs",
-    "note": "booked 11/28/26"
+    "category": "Possession of drugs"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-29T00:17:00Z",
-    "inmate_number": "14831380",
-    "name": "SANDERS MARTIN",
+    "date": "2026-11-29",
     "tier": "M1",
-    "category": "Assault",
-    "note": "booked 11/28/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-29T00:17:00Z",
-    "inmate_number": "14831378",
-    "name": "COBURN CHAD",
-    "tier": "F5",
-    "category": "Possession of drugs",
-    "note": "booked 11/28/26"
+    "category": "Assault"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-29T00:17:00Z",
-    "inmate_number": "2006367",
-    "name": "WILLIAMSON DAVID",
+    "date": "2026-11-29",
     "tier": "M1",
-    "category": "Cincinnati Municipal Code: general offenses",
-    "note": ""
+    "category": "Cincinnati Municipal Code: general offenses"
+  },
+  {
+    "event": "booked",
+    "date": "2026-11-29",
+    "tier": null,
+    "category": null
+  },
+  {
+    "event": "updated",
+    "date": "2026-11-29",
+    "tier": null,
+    "category": null
   },
   {
     "event": "updated",
@@ -70075,5 +70069,32 @@
     "tier": "M1",
     "category": "Driving under suspension",
     "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-06T01:02:24Z",
+    "inmate_number": "14320787",
+    "name": "JACOBY BRADY",
+    "tier": "M4",
+    "category": "Operation in willful or wanton disregard of safety",
+    "note": "booked 12/5/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-06T01:02:24Z",
+    "inmate_number": "1638366",
+    "name": "DEVAUGHN TONYA",
+    "tier": "M1",
+    "category": "Falsification",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-06T01:02:24Z",
+    "inmate_number": "2574973",
+    "name": "JOHNSON BILLY",
+    "tier": null,
+    "category": null,
+    "note": "booked (date not reported)"
   }
 ]
