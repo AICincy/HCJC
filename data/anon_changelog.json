@@ -60805,21 +60805,21 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-29T20:12:32Z",
-    "inmate_number": "14720645",
-    "name": "LOPEZ LEVONTAE",
+    "date": "2026-11-29",
     "tier": "M1",
-    "category": "Possessing criminal tools",
-    "note": "booked 11/29/26"
+    "category": "Possessing criminal tools"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-29T20:12:32Z",
-    "inmate_number": "2148263",
-    "name": "CROSSTY DARIUS",
+    "date": "2026-11-29",
     "tier": "M1",
-    "category": "Receiving stolen property",
-    "note": ""
+    "category": "Receiving stolen property"
+  },
+  {
+    "event": "updated",
+    "date": "2026-11-29",
+    "tier": "F3",
+    "category": "Having weapons while under disability"
   },
   {
     "event": "booked",
@@ -70477,5 +70477,32 @@
     "tier": "F2",
     "category": "Robbery",
     "note": "booked (date not reported)"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-06T21:12:46Z",
+    "inmate_number": "14182273",
+    "name": "DRYER AUSTIN",
+    "tier": "F5",
+    "category": "Possession of drugs",
+    "note": "booked 12/6/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-06T21:12:46Z",
+    "inmate_number": "14711204",
+    "name": "WILLIAMS NICKOLAS",
+    "tier": "M2",
+    "category": "Obstructing official business",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-06T21:12:46Z",
+    "inmate_number": "2800458",
+    "name": "SMITH LESHAWN",
+    "tier": "F2",
+    "category": "Robbery",
+    "note": ""
   }
 ]
