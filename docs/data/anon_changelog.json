@@ -60823,66 +60823,15 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-29T22:11:43Z",
-    "inmate_number": "1786219",
-    "name": "MCNEAR MARTEGOUS",
-    "tier": "M1",
-    "category": "Domestic violence",
-    "note": "booked 11/29/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-29T22:11:43Z",
-    "inmate_number": "2222755",
-    "name": "RILEY JERRY",
-    "tier": null,
-    "category": null,
-    "note": "booked (date not reported)"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-29T23:11:58Z",
-    "inmate_number": "14048961",
-    "name": "HARRIS TIMEYA",
+    "date": "2026-11-29",
     "tier": "M2",
-    "category": "Resisting arrest",
-    "note": "booked 11/29/26"
+    "category": "Resisting arrest"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-29T23:11:58Z",
-    "inmate_number": "1989679",
-    "name": "WALKER SHEFONTE",
+    "date": "2026-11-29",
     "tier": "F2",
-    "category": "Felonious assault",
-    "note": "booked 11/29/26"
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-11-29T23:11:58Z",
-    "inmate_number": "2222755",
-    "name": "RILEY JERRY",
-    "tier": "M1",
-    "category": "Violating protection order",
-    "note": ""
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-29T23:11:58Z",
-    "inmate_number": "2327403",
-    "name": "BISHOP DION",
-    "tier": "M4",
-    "category": "Criminal trespass",
-    "note": "booked 11/29/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-29T23:11:58Z",
-    "inmate_number": "2504179",
-    "name": "COLE ZAKIUSS",
-    "tier": "F5",
-    "category": "Possession of drugs",
-    "note": "booked 11/29/26"
+    "category": "Felonious assault"
   },
   {
     "event": "booked",
@@ -70513,5 +70462,14 @@
     "tier": "F5",
     "category": "Possession of drugs",
     "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-06T23:16:15Z",
+    "inmate_number": "2317440",
+    "name": "CARPER BRIAN",
+    "tier": "M1",
+    "category": "Domestic violence",
+    "note": "booked 12/6/26"
   }
 ]
