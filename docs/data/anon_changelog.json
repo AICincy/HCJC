@@ -60733,39 +60733,15 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-29T09:11:54Z",
-    "inmate_number": "14831397",
-    "name": "PEREZ-CRUZ GENOVELIO",
+    "date": "2026-11-29",
     "tier": "MM",
-    "category": "Operating a motor vehicle without reasonable control",
-    "note": "booked 11/29/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-29T09:11:54Z",
-    "inmate_number": "2448563",
-    "name": "RASHDAN JENNIFER",
-    "tier": "M1",
-    "category": "Assault",
-    "note": "booked 11/29/26"
+    "category": "Operating a motor vehicle without reasonable control"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-29T09:11:54Z",
-    "inmate_number": "14831392",
-    "name": "MUNRO NICHOLAS",
-    "tier": "MM",
-    "category": "Disorderly conduct",
-    "note": "no longer on HCSO public roster"
-  },
-  {
-    "event": "released",
-    "timestamp_utc": "2026-11-29T09:11:54Z",
-    "inmate_number": "14831358",
-    "name": "SHAPIRO LAUREN",
+    "date": "2026-11-29",
     "tier": "M1",
-    "category": "Operating a vehicle under the influence (OVI / DUI)",
-    "note": "no longer on HCSO public roster"
+    "category": "Operating a vehicle under the influence (OVI / DUI)"
   },
   {
     "event": "booked",
@@ -70350,6 +70326,78 @@
     "name": "RACE GREGORY",
     "tier": "M1",
     "category": "Assault",
+    "note": "booked 12/6/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-06T10:09:23Z",
+    "inmate_number": "14145259",
+    "name": "SEIFERT ANTHONY",
+    "tier": "M2",
+    "category": "Obstructing official business",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-06T10:09:23Z",
+    "inmate_number": "14217529",
+    "name": "GUERRANT DONALD",
+    "tier": "M4",
+    "category": "Failure to disclose personal information",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-06T10:09:23Z",
+    "inmate_number": "14832105",
+    "name": "NEWAZ MDWASIM",
+    "tier": "M1",
+    "category": "Failure to comply with order or signal of police officer",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-06T10:09:23Z",
+    "inmate_number": "1740288",
+    "name": "JONES REGINALD",
+    "tier": "M1",
+    "category": "Assault",
+    "note": "booked 12/6/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-06T10:09:23Z",
+    "inmate_number": "2041139",
+    "name": "RACE GREGORY",
+    "tier": "M1",
+    "category": "Assault",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-06T10:09:23Z",
+    "inmate_number": "2219320",
+    "name": "LAINHART DONALD",
+    "tier": null,
+    "category": null,
+    "note": "booked 12/6/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-06T10:09:23Z",
+    "inmate_number": "2311681",
+    "name": "RAILEY JAHMEL",
+    "tier": "F5",
+    "category": "Possession of drugs",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-06T10:09:23Z",
+    "inmate_number": "2270531",
+    "name": "PARKS WILLIAM",
+    "tier": "MM",
+    "category": "Slow speed (impeding traffic)",
     "note": "booked 12/6/26"
   }
 ]
