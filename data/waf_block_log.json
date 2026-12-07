@@ -1148949,5 +1148949,92 @@
     "photo_field_path": "img[2]@src data:image/png;base64",
     "payload_length": 0,
     "prev_sha256": "ce313f1ee138e1fddf93b64b6687df1743b399ad37fa64acc4d75b11e5534ca5"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-07T00:13:44Z",
+    "inmate_id": "14419608",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "5035f6c0688c0c9ad633428c02c35cc44bc28de9d61c3fb7a43f24e6588115b3"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-07T00:13:55Z",
+    "inmate_id": "14832121",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "9df896c5eeb1042e8ca204db2ed8579824a783ab26e0cf8035623985e1c6e74e"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-07T00:13:58Z",
+    "inmate_id": "14832122",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "8a3d7a9d6d0588930f20951a4bc20d0967aee210492c6605c3f6e9b8f4c549c8"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-07T00:14:08Z",
+    "inmate_id": "1689001",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "23c91f8596cac6c1908cdb99dab6e5f6dec1b2468e9a1a616480f5b53a426d7a"
+  },
+  {
+    "timestamp_utc": "2026-12-07T00:15:26Z",
+    "event": "detail_page_waf_block",
+    "inmate_id": "2546528",
+    "url": "/justice-center-services/inmate-search/inmate-detail/?id=2546528",
+    "http_status": null,
+    "failure_mode": "timeout",
+    "response_signature": null,
+    "response_length": 0,
+    "prev_sha256": "44e4d385819ecaaded804ea80ceae9fccd518094bf7c6104cc16303138a8e290"
+  },
+  {
+    "timestamp_utc": "2026-12-07T00:15:26Z",
+    "event": "detail_page_waf_block",
+    "inmate_id": "2566220",
+    "url": "/justice-center-services/inmate-search/inmate-detail/?id=2566220",
+    "http_status": null,
+    "failure_mode": "timeout",
+    "response_signature": null,
+    "response_length": 0,
+    "prev_sha256": "ac998aaae4fb4c1853d1d399422aa01bb2b453f9a80d393753277021164b3ad2"
+  },
+  {
+    "timestamp_utc": "2026-12-07T00:15:27Z",
+    "event": "detail_page_waf_block",
+    "inmate_id": "2569562",
+    "url": "/justice-center-services/inmate-search/inmate-detail/?id=2569562",
+    "http_status": null,
+    "failure_mode": "timeout",
+    "response_signature": null,
+    "response_length": 0,
+    "prev_sha256": "38b9e1c785f5b0c4d64e7cdf1babd1f924fd706946c8a18630f1dbac66120ec1"
+  },
+  {
+    "timestamp_utc": "2026-12-07T00:15:30Z",
+    "event": "detail_page_waf_block",
+    "inmate_id": "2572559",
+    "url": "/justice-center-services/inmate-search/inmate-detail/?id=2572559",
+    "http_status": null,
+    "failure_mode": "timeout",
+    "response_signature": null,
+    "response_length": 0,
+    "prev_sha256": "e9497e2db2fb8f4678ee14bc341364117a9a437942df4a16831113fdcc78ad9d"
+  },
+  {
+    "timestamp_utc": "2026-12-07T00:15:31Z",
+    "event": "detail_page_waf_block",
+    "inmate_id": "2681882",
+    "url": "/justice-center-services/inmate-search/inmate-detail/?id=2681882",
+    "http_status": null,
+    "failure_mode": "timeout",
+    "response_signature": null,
+    "response_length": 0,
+    "prev_sha256": "2ce8effaab2f788a4bdf8ed0f3e569f9d1e1964af06ceef0105a4408af6c4a2e"
   }
 ]
