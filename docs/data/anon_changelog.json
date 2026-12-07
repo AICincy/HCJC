@@ -60919,57 +60919,33 @@
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-30T02:12:49Z",
-    "inmate_number": "14484126",
-    "name": "ZEIS JORDAN",
+    "date": "2026-11-30",
     "tier": "MM",
-    "category": "Disorderly conduct",
-    "note": ""
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-11-30T02:12:49Z",
-    "inmate_number": "14831425",
-    "name": "WEST TEMAR",
-    "tier": null,
-    "category": null,
-    "note": ""
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-11-30T02:12:49Z",
-    "inmate_number": "2330412",
-    "name": "PRATHER TANYIKA",
-    "tier": null,
-    "category": null,
-    "note": "booked (date not reported)"
+    "category": "Disorderly conduct"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-30T02:12:49Z",
-    "inmate_number": "14149585",
-    "name": "SIMPSON AARON",
+    "date": "2026-11-30",
     "tier": "F5",
-    "category": "Possession of drugs",
-    "note": "no longer on HCSO public roster"
+    "category": "Possession of drugs"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-30T02:44:41Z",
-    "inmate_number": "14831063",
-    "name": "JONES PARRIN",
+    "date": "2026-11-30",
     "tier": "M1",
-    "category": "Misuse of credit cards",
-    "note": "booked 11/29/26"
+    "category": "Misuse of credit cards"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-30T02:44:41Z",
-    "inmate_number": "2330412",
-    "name": "PRATHER TANYIKA",
+    "date": "2026-11-30",
     "tier": "MM",
-    "category": "Sale and use of fireworks",
-    "note": ""
+    "category": "Sale and use of fireworks"
+  },
+  {
+    "event": "released",
+    "date": "2026-11-30",
+    "tier": null,
+    "category": null
   },
   {
     "event": "updated",
@@ -70608,6 +70584,51 @@
     "name": "JACKSON CLARENCE",
     "tier": "F1",
     "category": "Aggravated robbery",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-07T03:12:32Z",
+    "inmate_number": "1207105",
+    "name": "MOORE KEVIN",
+    "tier": "MM",
+    "category": "Hitchhiking - soliciting employment, business, or contributions from occupant of vehicle",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-07T03:12:32Z",
+    "inmate_number": "14444605",
+    "name": "WILLIAMS TYRA",
+    "tier": "M1",
+    "category": "Falsification",
+    "note": "booked 12/6/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-07T03:12:32Z",
+    "inmate_number": "2055579",
+    "name": "DAVIS STEVE",
+    "tier": "M1",
+    "category": "Theft",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-07T03:12:32Z",
+    "inmate_number": "2322262",
+    "name": "TURNER STEVEN",
+    "tier": "M1",
+    "category": "Assault",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-07T03:12:32Z",
+    "inmate_number": "2580855",
+    "name": "JACKSON CLARENCE",
+    "tier": "F2",
+    "category": "Robbery",
     "note": ""
   }
 ]
