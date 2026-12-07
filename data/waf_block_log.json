@@ -1149676,5 +1149676,13 @@
     "photo_field_path": "img[2]@src data:image/png;base64",
     "payload_length": 0,
     "prev_sha256": "a16b75188ad683f091c627ad626ab079215e1a9c51354a2cad17093902329271"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-07T13:12:34Z",
+    "inmate_id": "14130721",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "605843214b52a262a7649dfb205574b635b0c8eab3dbba84111d84451b340215"
   }
 ]

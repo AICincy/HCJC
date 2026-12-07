@@ -61057,75 +61057,45 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-30T11:12:51Z",
-    "inmate_number": "14372356",
-    "name": "WASHINGTON TOINAJA",
+    "date": "2026-11-30",
     "tier": "M1",
-    "category": "Failure to comply with order or signal of police officer",
-    "note": "booked (date not reported)"
+    "category": "Failure to comply with order or signal of police officer"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-30T12:15:27Z",
-    "inmate_number": "14372356",
-    "name": "WASHINGTON TOINAJA",
+    "date": "2026-11-30",
     "tier": "M1",
-    "category": "Failure to comply with order or signal of police officer",
-    "note": ""
+    "category": "Failure to comply with order or signal of police officer"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-30T13:13:14Z",
-    "inmate_number": "14596993",
-    "name": "BORDERS TORIAN",
+    "date": "2026-11-30",
     "tier": "F5",
-    "category": "Possession of drugs",
-    "note": "booked 11/30/26"
+    "category": "Possession of drugs"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-30T13:13:14Z",
-    "inmate_number": "14430993",
-    "name": "ESTEP HANNAH",
+    "date": "2026-11-30",
     "tier": "M1",
-    "category": "Failure to comply with order or signal of police officer",
-    "note": "no longer on HCSO public roster"
+    "category": "Failure to comply with order or signal of police officer"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-30T13:13:14Z",
-    "inmate_number": "2143331",
-    "name": "HARBIN AMY",
-    "tier": null,
-    "category": null,
-    "note": "no longer on HCSO public roster"
-  },
-  {
-    "event": "released",
-    "timestamp_utc": "2026-11-30T13:13:14Z",
-    "inmate_number": "2124545",
-    "name": "RODRIGUEZ AMY",
+    "date": "2026-11-30",
     "tier": "M1",
-    "category": "Endangering children",
-    "note": "no longer on HCSO public roster"
+    "category": "Endangering children"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-30T13:13:14Z",
-    "inmate_number": "2760460",
-    "name": "SHIELDS PARADISE",
+    "date": "2026-11-30",
     "tier": "M4",
-    "category": "Cincinnati Municipal Code: dangerous weapons and fireworks (discharging firearms)",
-    "note": "no longer on HCSO public roster"
+    "category": "Cincinnati Municipal Code: dangerous weapons and fireworks (discharging firearms)"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-30T13:13:14Z",
-    "inmate_number": "2761213",
-    "name": "SMARTT DAESHA",
+    "date": "2026-11-30",
     "tier": "F4",
-    "category": "Arson",
-    "note": "no longer on HCSO public roster"
+    "category": "Arson"
   },
   {
     "event": "updated",
@@ -70818,6 +70788,51 @@
     "name": "BADY TAMIAH",
     "tier": "M1",
     "category": "Aggravated menacing",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-07T13:13:24Z",
+    "inmate_number": "14130721",
+    "name": "LOVE DELSA",
+    "tier": "M1",
+    "category": "Driving on a suspended/revoked license",
+    "note": "booked 12/7/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-07T13:13:24Z",
+    "inmate_number": "2206128",
+    "name": "CHESTER ROBIN",
+    "tier": "M1",
+    "category": "Aggravated menacing",
+    "note": ""
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-07T13:13:24Z",
+    "inmate_number": "2172368",
+    "name": "GLENN ARTIST",
+    "tier": "MM",
+    "category": "Obstructing justice",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-07T13:13:24Z",
+    "inmate_number": "14592846",
+    "name": "HIX ISAIAH",
+    "tier": "M1",
+    "category": "Aggravated menacing",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-07T13:13:24Z",
+    "inmate_number": "1933779",
+    "name": "NIXSON DESRETA",
+    "tier": "F5",
+    "category": "Forgery",
     "note": "no longer on HCSO public roster"
   }
 ]
