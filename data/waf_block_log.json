@@ -1149036,5 +1149036,45 @@
     "response_signature": null,
     "response_length": 0,
     "prev_sha256": "2ce8effaab2f788a4bdf8ed0f3e569f9d1e1964af06ceef0105a4408af6c4a2e"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-07T01:13:10Z",
+    "inmate_id": "1207105",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "f885c380667a579b6c956fad2c500be17a6d634320c7d852047cdb7d93310d6e"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-07T01:13:28Z",
+    "inmate_id": "14682003",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "8f7565bc15a101f85ddf999045905e438799225e14fcdf07649f043b1d444139"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-07T01:13:47Z",
+    "inmate_id": "2055579",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "6756bb51c68ce8c3c9208caee8beb7d282030e8139a60b78e07441c09001a498"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-07T01:14:00Z",
+    "inmate_id": "2322262",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "d4e5c6c0c07e795903755167e35c582c999f058234aa4e5ed4c37fbdc1660453"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-07T01:14:08Z",
+    "inmate_id": "2580855",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "8db4a672ea9f7c9d7babc7775fd74b9dfd4bc5778381fc810a0a1229ec30c380"
   }
 ]

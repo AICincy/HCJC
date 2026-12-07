@@ -47580,6 +47580,18 @@
     "category": "Reckless operation of a vessel"
   },
   {
+    "event": "booked",
+    "date": "2026-10-07",
+    "tier": "MM",
+    "category": "Hitchhiking - soliciting employment, business, or contributions from occupant of vehicle"
+  },
+  {
+    "event": "updated",
+    "date": "2026-10-07",
+    "tier": "MM",
+    "category": "Hitchhiking - soliciting employment, business, or contributions from occupant of vehicle"
+  },
+  {
     "event": "updated",
     "date": "2026-10-08",
     "tier": "M1",
@@ -48070,6 +48082,12 @@
     "date": "2026-10-08",
     "tier": "F1",
     "category": "Aggravated burglary"
+  },
+  {
+    "event": "released",
+    "date": "2026-10-08",
+    "tier": "MM",
+    "category": "Hitchhiking - soliciting employment, business, or contributions from occupant of vehicle"
   },
   {
     "event": "booked",
@@ -51232,6 +51250,18 @@
     "date": "2026-10-15",
     "tier": "MM",
     "category": "Discard litter-public place"
+  },
+  {
+    "event": "booked",
+    "date": "2026-10-15",
+    "tier": "MM",
+    "category": "Hitchhiking - soliciting employment, business, or contributions from occupant of vehicle"
+  },
+  {
+    "event": "updated",
+    "date": "2026-10-15",
+    "tier": "MM",
+    "category": "Hitchhiking - soliciting employment, business, or contributions from occupant of vehicle"
   },
   {
     "event": "booked",
@@ -60835,30 +60865,33 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-30T00:15:51Z",
-    "inmate_number": "14561283",
-    "name": "BODDIE DEON",
+    "date": "2026-11-30",
     "tier": "M4",
-    "category": "Criminal trespass",
-    "note": "booked 11/29/26"
+    "category": "Criminal trespass"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-30T00:15:51Z",
-    "inmate_number": "1786219",
-    "name": "MCNEAR MARTEGOUS",
+    "date": "2026-11-30",
     "tier": "M1",
-    "category": "Domestic violence",
-    "note": ""
+    "category": "Domestic violence"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-30T00:15:51Z",
-    "inmate_number": "2222755",
-    "name": "RILEY JERRY",
+    "date": "2026-11-30",
     "tier": "M1",
-    "category": "Violating protection order",
-    "note": ""
+    "category": "Violating protection order"
+  },
+  {
+    "event": "booked",
+    "date": "2026-11-30",
+    "tier": null,
+    "category": null
+  },
+  {
+    "event": "updated",
+    "date": "2026-11-30",
+    "tier": null,
+    "category": null
   },
   {
     "event": "updated",
@@ -70516,5 +70549,68 @@
     "tier": "M1",
     "category": "Domestic violence",
     "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-07T01:14:12Z",
+    "inmate_number": "1207105",
+    "name": "MOORE KEVIN",
+    "tier": "MM",
+    "category": "Hitchhiking - soliciting employment, business, or contributions from occupant of vehicle",
+    "note": "booked 12/6/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-07T01:14:12Z",
+    "inmate_number": "14419608",
+    "name": "GLENN CIERRA",
+    "tier": "M1",
+    "category": "Cruelty to companion animals",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-07T01:14:12Z",
+    "inmate_number": "14832121",
+    "name": "JACKSON LEELA",
+    "tier": "M1",
+    "category": "Theft",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-07T01:14:12Z",
+    "inmate_number": "14832122",
+    "name": "SHAIBI NOWARA",
+    "tier": "M1",
+    "category": "Aggravated menacing",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-07T01:14:12Z",
+    "inmate_number": "2055579",
+    "name": "DAVIS STEVE",
+    "tier": "M1",
+    "category": "Theft",
+    "note": "booked 12/6/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-07T01:14:12Z",
+    "inmate_number": "2322262",
+    "name": "TURNER STEVEN",
+    "tier": "M1",
+    "category": "Assault",
+    "note": "booked 12/6/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-07T01:14:12Z",
+    "inmate_number": "2580855",
+    "name": "JACKSON CLARENCE",
+    "tier": "F1",
+    "category": "Aggravated robbery",
+    "note": "booked 12/6/26"
   }
 ]
