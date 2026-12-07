@@ -60973,66 +60973,45 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-30T05:10:57Z",
-    "inmate_number": "14819981",
-    "name": "WILLIAMS STEVEN",
+    "date": "2026-11-30",
     "tier": "M1",
-    "category": "Violating protection order",
-    "note": "booked (date not reported)"
+    "category": "Violating protection order"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-11-30T05:10:57Z",
-    "inmate_number": "2155672",
-    "name": "HENDRIX JASON",
+    "date": "2026-11-30",
     "tier": "M1",
-    "category": "Assault",
-    "note": ""
+    "category": "Assault"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-11-30T05:10:57Z",
-    "inmate_number": "2185656",
-    "name": "BROWN BRANDON",
+    "date": "2026-11-30",
     "tier": "M4",
-    "category": "Cincinnati Municipal Code: animals",
-    "note": "booked 11/29/26"
+    "category": "Cincinnati Municipal Code: animals"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-30T05:10:57Z",
-    "inmate_number": "2327403",
-    "name": "BISHOP DION",
+    "date": "2026-11-30",
     "tier": "M4",
-    "category": "Criminal trespass",
-    "note": "no longer on HCSO public roster"
+    "category": "Criminal trespass"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-30T05:10:57Z",
-    "inmate_number": "14831327",
-    "name": "ROBINSON RONNIQUE",
+    "date": "2026-11-30",
     "tier": "M1",
-    "category": "Assault",
-    "note": "no longer on HCSO public roster"
+    "category": "Assault"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-30T05:10:57Z",
-    "inmate_number": "14781421",
-    "name": "WILLBEY JESSICA",
+    "date": "2026-11-30",
     "tier": "M2",
-    "category": "Obstructing official business",
-    "note": "no longer on HCSO public roster"
+    "category": "Obstructing official business"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-11-30T05:10:57Z",
-    "inmate_number": "14484126",
-    "name": "ZEIS JORDAN",
+    "date": "2026-11-30",
     "tier": "MM",
-    "category": "Disorderly conduct",
-    "note": "no longer on HCSO public roster"
+    "category": "Disorderly conduct"
   },
   {
     "event": "updated",
@@ -70635,6 +70614,60 @@
     "name": "HUTSON LAMAR",
     "tier": "M1",
     "category": "Driving under FRA suspension",
+    "note": "booked 12/6/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-07T05:11:14Z",
+    "inmate_number": "14202408",
+    "name": "CROSSWHITE CHRISTOPHER",
+    "tier": "MM",
+    "category": "Slow speed (impeding traffic)",
+    "note": "booked 12/6/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-07T05:11:14Z",
+    "inmate_number": "14219489",
+    "name": "COLEMAN LAMYA",
+    "tier": "M2",
+    "category": "Obstructing official business",
+    "note": "booked 12/6/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-07T05:11:14Z",
+    "inmate_number": "14404957",
+    "name": "HUTSON LAMAR",
+    "tier": "M1",
+    "category": "Driving under FRA suspension",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-07T05:11:14Z",
+    "inmate_number": "14444605",
+    "name": "WILLIAMS TYRA",
+    "tier": "M1",
+    "category": "Falsification",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-07T05:11:14Z",
+    "inmate_number": "1692255",
+    "name": "EBERLE KEITH",
+    "tier": "M1",
+    "category": "Violating protection order",
+    "note": "booked (date not reported)"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-07T05:11:14Z",
+    "inmate_number": "2578600",
+    "name": "DAWKINS DAVID",
+    "tier": "MM",
+    "category": "Occupant restraining devices (seat belts)",
     "note": "booked 12/6/26"
   }
 ]
