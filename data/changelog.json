@@ -1,19 +1,5 @@
 [
   {
-    "event": "booked",
-    "inmate_number": "2709512",
-    "name": "CALLINAN BRADLEY",
-    "timestamp_utc": "2026-09-18T06:40:12Z",
-    "note": "booked 9/17/26"
-  },
-  {
-    "event": "released",
-    "inmate_number": "2643986",
-    "name": "CROWNOVER CHARLES",
-    "timestamp_utc": "2026-09-18T06:40:12Z",
-    "note": "no longer on HCSO public roster"
-  },
-  {
     "event": "released",
     "inmate_number": "14619241",
     "name": "FERRELL DONTE",
@@ -69998,5 +69984,19 @@
     "name": "JACKSON CLARENCE",
     "timestamp_utc": "2026-12-07T03:12:32Z",
     "note": ""
+  },
+  {
+    "event": "updated",
+    "inmate_number": "14444605",
+    "name": "WILLIAMS TYRA",
+    "timestamp_utc": "2026-12-07T04:13:15Z",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "inmate_number": "14404957",
+    "name": "HUTSON LAMAR",
+    "timestamp_utc": "2026-12-07T04:13:15Z",
+    "note": "booked 12/6/26"
   }
 ]
