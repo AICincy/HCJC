@@ -1151222,5 +1151222,21 @@
     "response_signature": null,
     "response_length": 0,
     "prev_sha256": "d777ae3886315501153aa0305d260740fd2c71f52a9d5571e231005306fceeea"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-08T19:53:47Z",
+    "inmate_id": "14250004",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "4b22be13ac0c86fba31ffcd8314412aba4b1b13141c680e3ef52471581bd7bb1"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-08T19:54:35Z",
+    "inmate_id": "2660554",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "10c286b39b05dfd21db87029fcddaf983e606e5ce26be48b50aaedcfb933ff97"
   }
 ]
