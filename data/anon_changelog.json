@@ -61399,21 +61399,15 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-12-01T01:13:48Z",
-    "inmate_number": "14768064",
-    "name": "ENGLISH JAGUR",
+    "date": "2026-12-01",
     "tier": "M1",
-    "category": "Domestic violence",
-    "note": "booked 11/30/26"
+    "category": "Domestic violence"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-12-01T01:13:48Z",
-    "inmate_number": "2220045",
-    "name": "HAMPTON ROBERT",
+    "date": "2026-12-01",
     "tier": "M1",
-    "category": "Driving under FRA suspension",
-    "note": "booked 11/30/26"
+    "category": "Driving under FRA suspension"
   },
   {
     "event": "booked",
@@ -71008,5 +71002,113 @@
     "tier": "M1",
     "category": "Domestic violence",
     "note": "booked 12/7/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-08T02:15:27Z",
+    "inmate_number": "14042424",
+    "name": "JACKSON LENEEK",
+    "tier": "M1",
+    "category": "Domestic violence",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-08T02:15:27Z",
+    "inmate_number": "14223615",
+    "name": "MAPP DARIAN",
+    "tier": "M1",
+    "category": "Theft",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-08T02:15:27Z",
+    "inmate_number": "14234660",
+    "name": "BROWN RICKEY",
+    "tier": "M1",
+    "category": "Domestic violence",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-08T02:15:27Z",
+    "inmate_number": "14425143",
+    "name": "RUDOLPH ELIAS",
+    "tier": "M2",
+    "category": "Criminal damaging",
+    "note": "booked 12/7/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-08T02:15:27Z",
+    "inmate_number": "14780304",
+    "name": "ANTHONY MARK",
+    "tier": "F5",
+    "category": "Forgery",
+    "note": "booked 12/7/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-08T02:15:27Z",
+    "inmate_number": "14832271",
+    "name": "MARTIN SAMARA",
+    "tier": "M1",
+    "category": "Theft",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-08T02:15:27Z",
+    "inmate_number": "14832269",
+    "name": "MARTIN AVA",
+    "tier": "M1",
+    "category": "Theft",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-08T02:15:27Z",
+    "inmate_number": "14832273",
+    "name": "HINKLE JAKOBE",
+    "tier": "M1",
+    "category": "Cincinnati Municipal Code: general offenses",
+    "note": "booked (date not reported)"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-08T02:15:27Z",
+    "inmate_number": "2369053",
+    "name": "VANCLEAVE DANIEL",
+    "tier": "M1",
+    "category": "Driving on a suspended/revoked license",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-08T02:15:27Z",
+    "inmate_number": "2133333",
+    "name": "WALLER SHON",
+    "tier": "F5",
+    "category": "Trafficking in drugs",
+    "note": "booked 12/7/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-08T02:15:27Z",
+    "inmate_number": "2474910",
+    "name": "KNIGHT THOMAS",
+    "tier": "M1",
+    "category": "Domestic violence",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-08T02:15:27Z",
+    "inmate_number": "2550295",
+    "name": "BYRD DELMAR",
+    "tier": "MM",
+    "category": "Illegal use or possession of drug paraphernalia",
+    "note": ""
   }
 ]
