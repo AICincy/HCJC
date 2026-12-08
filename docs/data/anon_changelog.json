@@ -61603,48 +61603,27 @@
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-12-01T13:16:57Z",
-    "inmate_number": "1538264",
-    "name": "BURTON JOEY",
+    "date": "2026-12-01",
     "tier": "M1",
-    "category": "Theft",
-    "note": "no longer on HCSO public roster"
+    "category": "Theft"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-12-01T13:16:57Z",
-    "inmate_number": "14807852",
-    "name": "EVANS DEANDRE",
+    "date": "2026-12-01",
     "tier": "F4",
-    "category": "Arson",
-    "note": "no longer on HCSO public roster"
+    "category": "Arson"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-12-01T13:16:57Z",
-    "inmate_number": "14831397",
-    "name": "PEREZ-CRUZ GENOVELIO",
+    "date": "2026-12-01",
     "tier": "MM",
-    "category": "Operating a motor vehicle without reasonable control",
-    "note": "no longer on HCSO public roster"
+    "category": "Operating a motor vehicle without reasonable control"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-12-01T13:16:57Z",
-    "inmate_number": "2079981",
-    "name": "SESTER JONATHAN",
+    "date": "2026-12-01",
     "tier": "M2",
-    "category": "Possessing drug abuse instruments",
-    "note": "no longer on HCSO public roster"
-  },
-  {
-    "event": "released",
-    "timestamp_utc": "2026-12-01T13:16:57Z",
-    "inmate_number": "14828940",
-    "name": "SY DJIBY",
-    "tier": "M1",
-    "category": "Theft",
-    "note": "no longer on HCSO public roster"
+    "category": "Possessing drug abuse instruments"
   },
   {
     "event": "booked",
@@ -71635,5 +71614,32 @@
     "tier": "M1",
     "category": "Theft",
     "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-08T14:16:52Z",
+    "inmate_number": "1723552",
+    "name": "ADAMS DARWIN",
+    "tier": "M1",
+    "category": "Assault",
+    "note": "booked (date not reported)"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-08T14:16:52Z",
+    "inmate_number": "1816097",
+    "name": "PETERSON CHARLES",
+    "tier": "F5",
+    "category": "Trafficking in drugs",
+    "note": "booked 12/8/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-08T14:16:52Z",
+    "inmate_number": "2677808",
+    "name": "BENTON BRUCE",
+    "tier": "M1",
+    "category": "Assault",
+    "note": ""
   }
 ]
