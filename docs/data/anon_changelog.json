@@ -61939,57 +61939,33 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-12-02T03:10:50Z",
-    "inmate_number": "2262209",
-    "name": "THOMAS LOUIS",
+    "date": "2026-12-02",
     "tier": "M1",
-    "category": "Carrying concealed weapons",
-    "note": "booked 12/1/26"
+    "category": "Carrying concealed weapons"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-12-02T03:10:50Z",
-    "inmate_number": "2663043",
-    "name": "FEAGIN ROBERT",
+    "date": "2026-12-02",
     "tier": "M1",
-    "category": "Discharging a firearm on or near prohibited premises",
-    "note": "booked 12/1/26"
+    "category": "Discharging a firearm on or near prohibited premises"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-12-02T03:10:50Z",
-    "inmate_number": "2834798",
-    "name": "BUNCH DANIEL",
-    "tier": null,
-    "category": null,
-    "note": "no longer on HCSO public roster"
+    "date": "2026-12-02",
+    "tier": "M1",
+    "category": "Driving on a suspended/revoked license"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-12-02T03:10:50Z",
-    "inmate_number": "14051213",
-    "name": "YOUNG BRITTANY",
+    "date": "2026-12-02",
     "tier": "M1",
-    "category": "Theft",
-    "note": "no longer on HCSO public roster"
+    "category": "Aggravated menacing"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-12-02T04:10:58Z",
-    "inmate_number": "2393963",
-    "name": "BURNAM BRIAN",
-    "tier": "M1",
-    "category": "Driving on a suspended/revoked license",
-    "note": "no longer on HCSO public roster"
-  },
-  {
-    "event": "released",
-    "timestamp_utc": "2026-12-02T04:10:58Z",
-    "inmate_number": "14732219",
-    "name": "HOOPER LEASIYA",
-    "tier": "M1",
-    "category": "Aggravated menacing",
-    "note": "no longer on HCSO public roster"
+    "date": "2026-12-02",
+    "tier": "F5",
+    "category": "Breaking and entering"
   },
   {
     "event": "booked",
@@ -72304,5 +72280,50 @@
     "tier": "M1",
     "category": "Theft",
     "note": "booked 12/8/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-09T04:11:34Z",
+    "inmate_number": "14203201",
+    "name": "COLEMAN MICHEAL",
+    "tier": "M1",
+    "category": "Violating protection order",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-09T04:11:34Z",
+    "inmate_number": "14608127",
+    "name": "COFFEE-DYKES CHRISLYN",
+    "tier": "M1",
+    "category": "Furnishing false information to officer issuing traffic ticket",
+    "note": "booked 12/8/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-09T04:11:34Z",
+    "inmate_number": "14739245",
+    "name": "HUTCHINSON GABRIEL",
+    "tier": "M1",
+    "category": "Theft",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-09T04:11:34Z",
+    "inmate_number": "2394878",
+    "name": "JONES ROBERT",
+    "tier": "M1",
+    "category": "Theft",
+    "note": ""
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-09T04:11:34Z",
+    "inmate_number": "14216680",
+    "name": "DAVENPORT DMARCO",
+    "tier": "M4",
+    "category": "Failure to disclose personal information",
+    "note": "no longer on HCSO public roster"
   }
 ]
