@@ -62323,48 +62323,27 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-12-02T20:19:07Z",
-    "inmate_number": "1478682",
-    "name": "NEWELL CHARLES",
-    "tier": null,
-    "category": null,
-    "note": "booked 12/2/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-12-02T20:19:07Z",
-    "inmate_number": "2083213",
-    "name": "EWING ERIC",
-    "tier": "M1",
-    "category": "Domestic violence",
-    "note": "booked 12/2/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-12-02T20:19:07Z",
-    "inmate_number": "2566220",
-    "name": "LEAR NIHIEM",
-    "tier": null,
-    "category": null,
-    "note": "booked 12/2/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-12-02T20:19:07Z",
-    "inmate_number": "2704466",
-    "name": "LACKEY KENDELL",
+    "date": "2026-12-02",
     "tier": "MM",
-    "category": "Illegal use or possession of drug paraphernalia",
-    "note": "booked (date not reported)"
+    "category": "Illegal use or possession of drug paraphernalia"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-12-02T20:19:07Z",
-    "inmate_number": "2519989",
-    "name": "BAILEY CHRISTOPHER",
+    "date": "2026-12-02",
     "tier": "MM",
-    "category": "Illegal use or possession of drug paraphernalia",
-    "note": "no longer on HCSO public roster"
+    "category": "Illegal use or possession of drug paraphernalia"
+  },
+  {
+    "event": "booked",
+    "date": "2026-12-02",
+    "tier": "F1",
+    "category": "Rape"
+  },
+  {
+    "event": "updated",
+    "date": "2026-12-02",
+    "tier": "F1",
+    "category": "Rape"
   },
   {
     "event": "booked",
@@ -72724,5 +72703,32 @@
     "tier": "M1",
     "category": "Inducing panic",
     "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-09T21:11:01Z",
+    "inmate_number": "14354371",
+    "name": "WOOTEN MARK",
+    "tier": "F5",
+    "category": "Vandalism",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-09T21:11:01Z",
+    "inmate_number": "14430900",
+    "name": "BA THIERNO",
+    "tier": "F1",
+    "category": "Rape",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-09T21:11:01Z",
+    "inmate_number": "1682773",
+    "name": "CRUSE PHILLIP",
+    "tier": "M1",
+    "category": "Aggravated menacing",
+    "note": ""
   }
 ]
