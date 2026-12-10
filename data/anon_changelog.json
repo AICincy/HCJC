@@ -41311,6 +41311,12 @@
   },
   {
     "event": "booked",
+    "date": "2026-09-23",
+    "tier": "M1",
+    "category": "Driving on a suspended/revoked license"
+  },
+  {
+    "event": "booked",
     "date": "2026-09-24",
     "tier": "F5",
     "category": "Possession of drugs"
@@ -41668,6 +41674,12 @@
     "date": "2026-09-24",
     "tier": "F5",
     "category": "Possession of drugs"
+  },
+  {
+    "event": "released",
+    "date": "2026-09-24",
+    "tier": "M1",
+    "category": "Driving on a suspended/revoked license"
   },
   {
     "event": "booked",
@@ -62539,120 +62551,63 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-12-03T04:13:17Z",
-    "inmate_number": "14267567",
-    "name": "LOARA JORGE",
+    "date": "2026-12-03",
     "tier": "M1",
-    "category": "Domestic violence",
-    "note": "booked 12/2/26"
+    "category": "Domestic violence"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-12-03T04:13:17Z",
-    "inmate_number": "14268875",
-    "name": "PERKINS TYLER",
+    "date": "2026-12-03",
     "tier": "M4",
-    "category": "Criminal trespass",
-    "note": "booked 12/2/26"
+    "category": "Criminal trespass"
+  },
+  {
+    "event": "updated",
+    "date": "2026-12-03",
+    "tier": "M1",
+    "category": "Domestic violence"
+  },
+  {
+    "event": "updated",
+    "date": "2026-12-03",
+    "tier": "M4",
+    "category": "Criminal trespass"
+  },
+  {
+    "event": "updated",
+    "date": "2026-12-03",
+    "tier": "M1",
+    "category": "Driving without a valid license"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-12-03T04:13:17Z",
-    "inmate_number": "2303958",
-    "name": "LOWE ANTOINETTE",
+    "date": "2026-12-03",
+    "tier": "M1",
+    "category": "Carrying concealed weapons"
+  },
+  {
+    "event": "updated",
+    "date": "2026-12-03",
     "tier": "F2",
-    "category": "Felonious assault",
-    "note": "booked 12/2/26"
+    "category": "Felonious assault"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-12-03T04:13:17Z",
-    "inmate_number": "2338521",
-    "name": "EVANS ALEX",
-    "tier": null,
-    "category": null,
-    "note": "no longer on HCSO public roster"
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-12-03T05:11:45Z",
-    "inmate_number": "14267567",
-    "name": "LOARA JORGE",
-    "tier": "M1",
-    "category": "Domestic violence",
-    "note": ""
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-12-03T05:11:45Z",
-    "inmate_number": "14268875",
-    "name": "PERKINS TYLER",
-    "tier": "M4",
-    "category": "Criminal trespass",
-    "note": ""
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-12-03T05:11:45Z",
-    "inmate_number": "1519697",
-    "name": "BURGE JAMAAL",
-    "tier": "M1",
-    "category": "Theft",
-    "note": "booked 12/2/26"
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-12-03T05:11:45Z",
-    "inmate_number": "2141430",
-    "name": "BODLEY WILLIAM",
-    "tier": "M1",
-    "category": "Driving without a valid license",
-    "note": ""
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-12-03T05:11:45Z",
-    "inmate_number": "2231631",
-    "name": "WILSON WADE",
-    "tier": "M1",
-    "category": "Carrying concealed weapons",
-    "note": "booked (date not reported)"
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-12-03T05:11:45Z",
-    "inmate_number": "2303958",
-    "name": "LOWE ANTOINETTE",
-    "tier": "F2",
-    "category": "Felonious assault",
-    "note": ""
-  },
-  {
-    "event": "released",
-    "timestamp_utc": "2026-12-03T05:11:45Z",
-    "inmate_number": "14240602",
-    "name": "CARROLL DAMON",
+    "date": "2026-12-03",
     "tier": "M2",
-    "category": "Obstructing official business",
-    "note": "no longer on HCSO public roster"
+    "category": "Obstructing official business"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-12-03T05:11:45Z",
-    "inmate_number": "1478992",
-    "name": "GOODEN TY",
+    "date": "2026-12-03",
     "tier": "M1",
-    "category": "Domestic violence",
-    "note": "no longer on HCSO public roster"
+    "category": "Domestic violence"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-12-03T05:11:45Z",
-    "inmate_number": "1370319",
-    "name": "SMITH DOUGLAS",
+    "date": "2026-12-03",
     "tier": "MM",
-    "category": "Illegal use or possession of drug paraphernalia",
-    "note": "no longer on HCSO public roster"
+    "category": "Illegal use or possession of drug paraphernalia"
   },
   {
     "event": "updated",
@@ -72958,5 +72913,77 @@
     "tier": "MM",
     "category": "Disorderly conduct",
     "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-10T05:12:03Z",
+    "inmate_number": "1354839",
+    "name": "WALLACE SHAWN",
+    "tier": "M4",
+    "category": "Criminal trespass",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-10T05:12:03Z",
+    "inmate_number": "14743369",
+    "name": "GUINN REVONTEZ",
+    "tier": "M1",
+    "category": "Receiving stolen property",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-10T05:12:03Z",
+    "inmate_number": "14740601",
+    "name": "AGUILAR SENDER",
+    "tier": "MM",
+    "category": "Rules for driving in marked lanes",
+    "note": "booked 12/9/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-10T05:12:03Z",
+    "inmate_number": "14832530",
+    "name": "NOEL JOHN",
+    "tier": "M1",
+    "category": "Theft",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-10T05:12:03Z",
+    "inmate_number": "1761250",
+    "name": "JOHNSON LAKESHA",
+    "tier": "F5",
+    "category": "Possession of drugs",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-10T05:12:03Z",
+    "inmate_number": "2098945",
+    "name": "HEDGES GLEN",
+    "tier": "M2",
+    "category": "Obstructing official business",
+    "note": "booked 12/9/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-10T05:12:03Z",
+    "inmate_number": "2304191",
+    "name": "SMITH LC",
+    "tier": "M1",
+    "category": "Driving on a suspended/revoked license",
+    "note": "booked 12/9/26"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-10T05:12:03Z",
+    "inmate_number": "14832529",
+    "name": "MCCRAY ANTONIA",
+    "tier": "M4",
+    "category": "Criminal trespass",
+    "note": "no longer on HCSO public roster"
   }
 ]
