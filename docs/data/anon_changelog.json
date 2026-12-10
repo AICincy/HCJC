@@ -62929,102 +62929,33 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-12-03T22:11:23Z",
-    "inmate_number": "14184204",
-    "name": "BLANKUMSEE KENNETH",
+    "date": "2026-12-03",
     "tier": "MM",
-    "category": "Booking hold (no ORC code on file)",
-    "note": "booked 12/3/26"
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-12-03T22:11:23Z",
-    "inmate_number": "14818077",
-    "name": "RHOADS WILLIAM",
-    "tier": "M2",
-    "category": "Obstructing official business",
-    "note": ""
+    "category": "Booking hold (no ORC code on file)"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-12-03T22:11:23Z",
-    "inmate_number": "14693211",
-    "name": "GAINES DARYL",
+    "date": "2026-12-03",
     "tier": "F5",
-    "category": "Possession of drugs",
-    "note": "booked 12/3/26"
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-12-03T22:11:23Z",
-    "inmate_number": "1837436",
-    "name": "MOONEY WILLIAM",
-    "tier": "M4",
-    "category": "Criminal trespass",
-    "note": ""
+    "category": "Possession of drugs"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-12-03T22:11:23Z",
-    "inmate_number": "1859802",
-    "name": "BUSH ANDERA",
-    "tier": "M4",
-    "category": "Criminal trespass",
-    "note": "booked 12/3/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-12-03T22:11:23Z",
-    "inmate_number": "1976813",
-    "name": "SULLIVAN CHARLES",
+    "date": "2026-12-03",
     "tier": "M1",
-    "category": "Driving on a suspended/revoked license",
-    "note": "booked 12/3/26"
+    "category": "Driving on a suspended/revoked license"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-12-03T22:11:23Z",
-    "inmate_number": "2303958",
-    "name": "LOWE ANTOINETTE",
+    "date": "2026-12-03",
     "tier": "M2",
-    "category": "Resisting arrest",
-    "note": ""
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-12-03T22:11:23Z",
-    "inmate_number": "2417303",
-    "name": "WHITE DEANTHONY",
-    "tier": "M1",
-    "category": "Assault",
-    "note": ""
+    "category": "Resisting arrest"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-12-03T22:11:23Z",
-    "inmate_number": "2421376",
-    "name": "EICHELBRENNER JAMES",
-    "tier": null,
-    "category": null,
-    "note": "booked (date not reported)"
-  },
-  {
-    "event": "released",
-    "timestamp_utc": "2026-12-03T22:11:23Z",
-    "inmate_number": "2484788",
-    "name": "EARLS JASON",
+    "date": "2026-12-03",
     "tier": "MM",
-    "category": "Disorderly conduct",
-    "note": "no longer on HCSO public roster"
-  },
-  {
-    "event": "released",
-    "timestamp_utc": "2026-12-03T22:11:23Z",
-    "inmate_number": "1755329",
-    "name": "HAYES LAFONZO",
-    "tier": "M1",
-    "category": "Aggravated menacing",
-    "note": "no longer on HCSO public roster"
+    "category": "Open container of beer or intoxicating liquor in a vehicle"
   },
   {
     "event": "updated",
@@ -73374,6 +73305,96 @@
     "name": "BRILEY DESIRAE",
     "tier": "MM",
     "category": "Illegal use or possession of drug paraphernalia",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-10T22:13:28Z",
+    "inmate_number": "14324425",
+    "name": "FAIRBANKS ANTWON",
+    "tier": "M1",
+    "category": "Failure to comply with order or signal of police officer",
+    "note": "booked 12/10/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-10T22:13:28Z",
+    "inmate_number": "14447498",
+    "name": "JOHNSON DAMAR",
+    "tier": "M1",
+    "category": "Violating protection order",
+    "note": "booked 12/10/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-10T22:13:28Z",
+    "inmate_number": "1529183",
+    "name": "BRANDT MARK",
+    "tier": "M1",
+    "category": "Cincinnati Municipal Code: general offenses",
+    "note": "booked 12/10/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-10T22:13:28Z",
+    "inmate_number": "2650130",
+    "name": "COLLINS RODNEY",
+    "tier": "MM",
+    "category": "Disorderly conduct",
+    "note": "booked 12/10/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-10T22:13:28Z",
+    "inmate_number": "2719404",
+    "name": "BONNER CAMERON",
+    "tier": "F5",
+    "category": "Trafficking in drugs",
+    "note": "booked 12/10/26"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-10T22:13:28Z",
+    "inmate_number": "2520605",
+    "name": "AHRMAN CHRISTINA",
+    "tier": "F5",
+    "category": "Possession of drugs",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-10T22:13:28Z",
+    "inmate_number": "14783997",
+    "name": "GLENN ARMONDO",
+    "tier": "F4",
+    "category": "Unlawful sexual conduct with a minor",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-10T22:13:28Z",
+    "inmate_number": "1568972",
+    "name": "JENKINS DEMARCO",
+    "tier": "M1",
+    "category": "Nonsupport of dependents",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-10T22:13:28Z",
+    "inmate_number": "14472498",
+    "name": "WEBB TAWANA",
+    "tier": "F5",
+    "category": "Possession of drugs",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-10T22:13:28Z",
+    "inmate_number": "14718298",
+    "name": "WOLFE TEDARRO",
+    "tier": "M4",
+    "category": "Failure to disclose personal information",
     "note": "no longer on HCSO public roster"
   }
 ]
