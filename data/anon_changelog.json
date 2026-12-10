@@ -62665,39 +62665,21 @@
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-12-03T10:13:58Z",
-    "inmate_number": "1582727",
-    "name": "BOLWARE KEVIN",
+    "date": "2026-12-03",
     "tier": "M1",
-    "category": "Assault",
-    "note": ""
+    "category": "Assault"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-12-03T10:13:58Z",
-    "inmate_number": "1684770",
-    "name": "BERNEY JEROME",
+    "date": "2026-12-03",
     "tier": "M1",
-    "category": "Aggravated menacing",
-    "note": "booked 12/3/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-12-03T11:12:23Z",
-    "inmate_number": "14054134",
-    "name": "PRICE JONATHAN",
-    "tier": null,
-    "category": null,
-    "note": "booked (date not reported)"
+    "category": "Aggravated menacing"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-12-03T11:12:23Z",
-    "inmate_number": "1684770",
-    "name": "BERNEY JEROME",
+    "date": "2026-12-03",
     "tier": "M1",
-    "category": "Aggravated menacing",
-    "note": ""
+    "category": "Aggravated menacing"
   },
   {
     "event": "updated",
@@ -73066,5 +73048,50 @@
     "tier": "M1",
     "category": "Domestic violence",
     "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-10T11:13:12Z",
+    "inmate_number": "14590509",
+    "name": "WALKER LAMONTAY",
+    "tier": "F2",
+    "category": "Felonious assault",
+    "note": "booked 12/10/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-10T11:13:12Z",
+    "inmate_number": "14832538",
+    "name": "TUBBS JASMYN",
+    "tier": "M1",
+    "category": "Domestic violence",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-10T11:13:12Z",
+    "inmate_number": "2610539",
+    "name": "HIGGINS CARLOS",
+    "tier": "M1",
+    "category": "Operating a vehicle under the influence (OVI / DUI)",
+    "note": "booked 12/10/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-10T11:13:12Z",
+    "inmate_number": "2788761",
+    "name": "POWELL MATTHEW",
+    "tier": "M1",
+    "category": "Domestic violence",
+    "note": "booked 12/10/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-10T11:13:12Z",
+    "inmate_number": "2800456",
+    "name": "JOHNSON MARCUS",
+    "tier": "F1",
+    "category": "Aggravated robbery",
+    "note": "booked 12/10/26"
   }
 ]
