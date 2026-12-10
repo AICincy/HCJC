@@ -50755,6 +50755,18 @@
   },
   {
     "event": "booked",
+    "date": "2026-10-14",
+    "tier": "F2",
+    "category": "Robbery"
+  },
+  {
+    "event": "updated",
+    "date": "2026-10-14",
+    "tier": "F2",
+    "category": "Robbery"
+  },
+  {
+    "event": "booked",
     "date": "2026-10-15",
     "tier": "M4",
     "category": "Criminal trespass"
@@ -51292,6 +51304,12 @@
     "date": "2026-10-15",
     "tier": "MM",
     "category": "Hitchhiking - soliciting employment, business, or contributions from occupant of vehicle"
+  },
+  {
+    "event": "updated",
+    "date": "2026-10-15",
+    "tier": "F2",
+    "category": "Robbery"
   },
   {
     "event": "booked",
@@ -61866,6 +61884,12 @@
     "category": "Driving under suspension"
   },
   {
+    "event": "booked",
+    "date": "2026-12-01",
+    "tier": "F2",
+    "category": "Robbery"
+  },
+  {
     "event": "updated",
     "date": "2026-12-02",
     "tier": "M1",
@@ -62398,6 +62422,12 @@
     "date": "2026-12-02",
     "tier": "M1",
     "category": "Operating a vehicle under the influence (OVI / DUI)"
+  },
+  {
+    "event": "updated",
+    "date": "2026-12-02",
+    "tier": "F2",
+    "category": "Robbery"
   },
   {
     "event": "updated",
@@ -72721,5 +72751,68 @@
     "tier": "MM",
     "category": "Booking hold (no ORC code on file)",
     "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-10T01:12:10Z",
+    "inmate_number": "1041715",
+    "name": "DELAMAR WILLIAM",
+    "tier": "F3",
+    "category": "Tampering with evidence",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-10T01:12:10Z",
+    "inmate_number": "14142609",
+    "name": "WELTON RACHEL",
+    "tier": "F5",
+    "category": "Breaking and entering",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-10T01:12:10Z",
+    "inmate_number": "14489765",
+    "name": "COOGAN JAMIE",
+    "tier": null,
+    "category": null,
+    "note": "booked 12/9/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-10T01:12:10Z",
+    "inmate_number": "1535499",
+    "name": "HARRIS ARTEZ",
+    "tier": "F2",
+    "category": "Robbery",
+    "note": "booked 12/9/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-10T01:12:10Z",
+    "inmate_number": "14832524",
+    "name": "COLLANBINE CHARLES",
+    "tier": null,
+    "category": null,
+    "note": "booked 12/9/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-10T01:12:10Z",
+    "inmate_number": "1600850",
+    "name": "HEARD WILLIAM",
+    "tier": null,
+    "category": null,
+    "note": "booked 12/9/26"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-10T01:12:10Z",
+    "inmate_number": "2039776",
+    "name": "BAKER WILLIAM",
+    "tier": "M1",
+    "category": "Domestic violence",
+    "note": ""
   }
 ]
