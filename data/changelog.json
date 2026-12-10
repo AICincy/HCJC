@@ -1,20 +1,6 @@
 [
   {
     "event": "updated",
-    "inmate_number": "14270803",
-    "name": "TOOSON KANESHA",
-    "timestamp_utc": "2026-09-22T17:46:15Z",
-    "note": ""
-  },
-  {
-    "event": "updated",
-    "inmate_number": "14272937",
-    "name": "FABIEN ALAIN",
-    "timestamp_utc": "2026-09-22T17:46:15Z",
-    "note": ""
-  },
-  {
-    "event": "updated",
     "inmate_number": "14271414",
     "name": "STEVENS CEANTAE",
     "timestamp_utc": "2026-09-22T17:46:15Z",
@@ -69998,5 +69984,19 @@
     "name": "POWELL MATTHEW",
     "timestamp_utc": "2026-12-10T09:13:14Z",
     "note": "booked 12/10/26"
+  },
+  {
+    "event": "booked",
+    "inmate_number": "14832538",
+    "name": "TUBBS JASMYN",
+    "timestamp_utc": "2026-12-10T10:11:35Z",
+    "note": "booked 12/10/26"
+  },
+  {
+    "event": "released",
+    "inmate_number": "2788761",
+    "name": "POWELL MATTHEW",
+    "timestamp_utc": "2026-12-10T10:11:35Z",
+    "note": "no longer on HCSO public roster"
   }
 ]
