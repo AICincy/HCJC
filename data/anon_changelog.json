@@ -63031,57 +63031,33 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-12-04T01:12:03Z",
-    "inmate_number": "14230189",
-    "name": "TYE JIKARIA",
+    "date": "2026-12-04",
     "tier": "F2",
-    "category": "Felonious assault",
-    "note": "booked 12/3/26"
+    "category": "Felonious assault"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-12-04T01:12:03Z",
-    "inmate_number": "14577717",
-    "name": "GALLIHER DONZEL",
+    "date": "2026-12-04",
     "tier": "M4",
-    "category": "Menacing",
-    "note": ""
+    "category": "Menacing"
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-12-04T01:12:03Z",
-    "inmate_number": "14382800",
-    "name": "GAUGLER JACOB",
-    "tier": null,
-    "category": null,
-    "note": "booked 12/3/26"
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-12-04T01:12:03Z",
-    "inmate_number": "14831927",
-    "name": "SEQUERIA BRYON",
+    "date": "2026-12-04",
     "tier": "F5",
-    "category": "Importuning",
-    "note": "booked 12/3/26"
+    "category": "Importuning"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-12-04T01:12:03Z",
-    "inmate_number": "1859802",
-    "name": "BUSH ANDERA",
+    "date": "2026-12-04",
     "tier": "M4",
-    "category": "Criminal trespass",
-    "note": ""
+    "category": "Criminal trespass"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-12-04T01:12:03Z",
-    "inmate_number": "2546528",
-    "name": "HOPKINS MELVIN",
+    "date": "2026-12-04",
     "tier": "F5",
-    "category": "Harassment with a bodily substance",
-    "note": ""
+    "category": "Harassment with a bodily substance"
   },
   {
     "event": "booked",
@@ -73459,5 +73435,14 @@
     "tier": "M1",
     "category": "Driving on a suspended/revoked license",
     "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-11T01:15:20Z",
+    "inmate_number": "14832661",
+    "name": "LUNSFORD AIDEN",
+    "tier": "M1",
+    "category": "Driving on a suspended/revoked license",
+    "note": "booked 12/10/26"
   }
 ]
