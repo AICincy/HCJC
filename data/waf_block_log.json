@@ -1153652,5 +1153652,68 @@
     "roster_stale_hours": 1.0,
     "note": "HCSO list sweep returned a degraded roster; last-good data kept.",
     "prev_sha256": "ccd95bc6f37f1cab8bb74c813050c7df8c80452be5e15d4a0f42f4d0d4a292a5"
+  },
+  {
+    "timestamp_utc": "2026-12-11T05:10:14Z",
+    "event": "recovered",
+    "seen_count": 1177,
+    "note": "HCSO list sweep succeeded; automated access restored.",
+    "prev_sha256": "38572dfffc854e6707dc8071ad3977537869875065ea57857576c50e92303edc"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-11T05:10:35Z",
+    "inmate_id": "14406559",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "9e7d7ac5f01dfc6e85cb56b9daf9a8fdf1f69edeaf8bbe4c3809addf3db36e70"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-11T05:10:41Z",
+    "inmate_id": "14682003",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "2a5f17a878d16ab841861444123485383be11635f576b42f7642c2725cb64cef"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-11T05:10:44Z",
+    "inmate_id": "14743369",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "ce60ee64d172e970e737ee224fd68af6e32669441217a54fced4da30bffa6c71"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-11T05:10:44Z",
+    "inmate_id": "14772685",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "9e166379352655f3377eaf795813c7303f71ca61bdc8aedaa50fa4f53796e0de"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-11T05:10:54Z",
+    "inmate_id": "1651143",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "9d5cb7e601ee68d9115543cfb8055b0e0485080a766be221a4c95c0b23e10ceb"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-11T05:10:57Z",
+    "inmate_id": "1732321",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "b66c5e8e6b524546b26714a4ebcbf54b0d76de4a9d93f1aa7dce352c0a61d50f"
+  },
+  {
+    "event": "empty_photo_observed",
+    "timestamp_utc": "2026-12-11T05:11:03Z",
+    "inmate_id": "1883129",
+    "photo_field_path": "img[2]@src data:image/png;base64",
+    "payload_length": 0,
+    "prev_sha256": "ba00ff310f35cc347f2237ffcaef949860c3e9c0290b87170c164ff192ddf6b8"
   }
 ]
