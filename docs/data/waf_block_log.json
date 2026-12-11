@@ -1153638,5 +1153638,19 @@
     "photo_field_path": "img[2]@src data:image/png;base64",
     "payload_length": 0,
     "prev_sha256": "228556beb23fdf72b3b00525e5acae81ff7a8e341f7f42b0412b0824c3ba5fbe"
+  },
+  {
+    "timestamp_utc": "2026-12-11T04:09:56Z",
+    "event": "blocked",
+    "prev_count": 1174,
+    "seen_count": 0,
+    "surnames_total": 26,
+    "surnames_failed": 0,
+    "failed_fraction": 0.0,
+    "http_status_counts": {},
+    "block_sample": null,
+    "roster_stale_hours": 1.0,
+    "note": "HCSO list sweep returned a degraded roster; last-good data kept.",
+    "prev_sha256": "ccd95bc6f37f1cab8bb74c813050c7df8c80452be5e15d4a0f42f4d0d4a292a5"
   }
 ]
