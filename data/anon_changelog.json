@@ -44916,6 +44916,12 @@
     "category": "Murder"
   },
   {
+    "event": "released",
+    "date": "2026-09-29",
+    "tier": "M1",
+    "category": "Menacing by stalking"
+  },
+  {
     "event": "booked",
     "date": "2026-10-03",
     "tier": "F2",
@@ -63727,48 +63733,21 @@
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-12-05T04:10:43Z",
-    "inmate_number": "14176552",
-    "name": "BOOMERSHINE KYLE",
-    "tier": "M4",
-    "category": "Criminal trespass",
-    "note": ""
-  },
-  {
-    "event": "booked",
-    "timestamp_utc": "2026-12-05T04:10:43Z",
-    "inmate_number": "14820396",
-    "name": "MALARKEY RACHEL",
-    "tier": null,
-    "category": null,
-    "note": "booked (date not reported)"
+    "date": "2026-12-05",
+    "tier": "M1",
+    "category": "Operating a vehicle under the influence (OVI / DUI)"
   },
   {
     "event": "updated",
-    "timestamp_utc": "2026-12-05T04:10:43Z",
-    "inmate_number": "2246911",
-    "name": "LEE JOHN",
+    "date": "2026-12-05",
     "tier": "M1",
-    "category": "Operating a vehicle under the influence (OVI / DUI)",
-    "note": ""
-  },
-  {
-    "event": "updated",
-    "timestamp_utc": "2026-12-05T04:10:43Z",
-    "inmate_number": "2593253",
-    "name": "SHECKLES SONTEZ",
-    "tier": "M1",
-    "category": "Driving under suspension or cancellation",
-    "note": ""
+    "category": "Driving under suspension or cancellation"
   },
   {
     "event": "released",
-    "timestamp_utc": "2026-12-05T04:10:43Z",
-    "inmate_number": "2141430",
-    "name": "BODLEY WILLIAM",
+    "date": "2026-12-05",
     "tier": "M1",
-    "category": "Driving without a valid license",
-    "note": "no longer on HCSO public roster"
+    "category": "Driving without a valid license"
   },
   {
     "event": "updated",
@@ -73903,5 +73882,50 @@
     "tier": "M1",
     "category": "Driving on a suspended/revoked license",
     "note": ""
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-12T04:11:07Z",
+    "inmate_number": "14614821",
+    "name": "DYER ZEREE",
+    "tier": "F5",
+    "category": "Trafficking in drugs",
+    "note": "booked 12/11/26"
+  },
+  {
+    "event": "booked",
+    "timestamp_utc": "2026-12-12T04:11:07Z",
+    "inmate_number": "2541440",
+    "name": "HILL JUSTIN",
+    "tier": "M1",
+    "category": "Menacing by stalking",
+    "note": "booked 12/11/26"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-12T04:11:07Z",
+    "inmate_number": "1983847",
+    "name": "BOWKER CRYSTAL",
+    "tier": null,
+    "category": null,
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-12T04:11:07Z",
+    "inmate_number": "1614819",
+    "name": "MASSEY MACARTHUR",
+    "tier": "F5",
+    "category": "Forgery",
+    "note": "no longer on HCSO public roster"
+  },
+  {
+    "event": "released",
+    "timestamp_utc": "2026-12-12T04:11:07Z",
+    "inmate_number": "2248517",
+    "name": "MORRIS ANTHONY",
+    "tier": "F5",
+    "category": "Trafficking in drugs",
+    "note": "no longer on HCSO public roster"
   }
 ]
