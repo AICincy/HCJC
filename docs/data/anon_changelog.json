@@ -63871,24 +63871,6 @@
   },
   {
     "event": "booked",
-    "timestamp_utc": "2026-12-05T13:22:58Z",
-    "inmate_number": "2327293",
-    "name": "OGLESBY ANDRE",
-    "tier": "M1",
-    "category": "Domestic violence",
-    "note": "booked 12/5/26"
-  },
-  {
-    "event": "released",
-    "timestamp_utc": "2026-12-05T13:22:58Z",
-    "inmate_number": "2245825",
-    "name": "TAYLOR JAMEL",
-    "tier": null,
-    "category": null,
-    "note": "no longer on HCSO public roster"
-  },
-  {
-    "event": "booked",
     "timestamp_utc": "2026-12-05T15:12:51Z",
     "inmate_number": "14254248",
     "name": "JACKSON REGINALD",
@@ -74065,5 +74047,23 @@
     "tier": "M4",
     "category": "Criminal trespass",
     "note": "booked (date not reported)"
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-12T14:15:26Z",
+    "inmate_number": "14666803",
+    "name": "STEIN PAIGE",
+    "tier": "M1",
+    "category": "Violating protection order",
+    "note": ""
+  },
+  {
+    "event": "updated",
+    "timestamp_utc": "2026-12-12T14:15:26Z",
+    "inmate_number": "1965619",
+    "name": "HILL SCOTT",
+    "tier": "M4",
+    "category": "Criminal trespass",
+    "note": ""
   }
 ]
