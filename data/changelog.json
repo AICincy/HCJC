@@ -1,27 +1,6 @@
 [
   {
     "event": "updated",
-    "inmate_number": "1564547",
-    "name": "RICHARDSON WINFRED",
-    "timestamp_utc": "2026-09-22T17:46:15Z",
-    "note": ""
-  },
-  {
-    "event": "updated",
-    "inmate_number": "1566666",
-    "name": "NOLEN TASHAWNA",
-    "timestamp_utc": "2026-09-22T17:46:15Z",
-    "note": ""
-  },
-  {
-    "event": "updated",
-    "inmate_number": "1552415",
-    "name": "MCCOY DONTA",
-    "timestamp_utc": "2026-09-22T17:46:15Z",
-    "note": ""
-  },
-  {
-    "event": "updated",
     "inmate_number": "1568347",
     "name": "ALLEN LEROY",
     "timestamp_utc": "2026-09-22T17:46:15Z",
@@ -69997,6 +69976,27 @@
     "inmate_number": "14666803",
     "name": "STEIN PAIGE",
     "timestamp_utc": "2026-12-12T12:13:49Z",
+    "note": "booked (date not reported)"
+  },
+  {
+    "event": "booked",
+    "inmate_number": "14650487",
+    "name": "SPRINGS ZACHARY",
+    "timestamp_utc": "2026-12-12T13:14:08Z",
+    "note": "booked 12/12/26"
+  },
+  {
+    "event": "updated",
+    "inmate_number": "14666803",
+    "name": "STEIN PAIGE",
+    "timestamp_utc": "2026-12-12T13:14:08Z",
+    "note": ""
+  },
+  {
+    "event": "booked",
+    "inmate_number": "1965619",
+    "name": "HILL SCOTT",
+    "timestamp_utc": "2026-12-12T13:14:08Z",
     "note": "booked (date not reported)"
   }
 ]
